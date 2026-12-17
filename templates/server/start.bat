@@ -8,7 +8,7 @@ for %%f in (fabric-server-*.jar server.jar) do (
   )
 )
 echo [ERROR] Khong tim thay fabric-server-*.jar hoac server.jar trong thu muc nay.
-echo Hay cai Fabric Dedicated Server 26.3 (Fabric Loader 0.20.1) vao thu muc nay roi chay lai start.bat.
+echo Hay cai Fabric Dedicated Server 26.4 (Fabric Loader 0.20.1) vao thu muc nay roi chay lai start.bat.
 pause
 exit /b 1
 :run

@@ -8,7 +8,7 @@ for f in fabric-server-*.jar server.jar; do
   fi
 done
 if [ -z "$JAR" ]; then
-  echo "[ERROR] fabric-server-*.jar or server.jar not found. Install Fabric Server 26.3 (Loader 0.20.1) here first." >&2
+  echo "[ERROR] fabric-server-*.jar or server.jar not found. Install Fabric Server 26.4 (Loader 0.20.1) here first." >&2
   exit 1
 fi
 MIN_RAM="${SERVER_MIN_RAM:-4G}"

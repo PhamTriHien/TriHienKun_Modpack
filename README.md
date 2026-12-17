@@ -1,15 +1,15 @@
-# Prominence II: RPG [MC 26.3 Fabric] — TriHienKun Modpack (Wave V63)
+# Prominence II: RPG [MC 26.4 Fabric] — TriHienKun Modpack (Wave V64)
 
-Kho lưu trữ chính thức cho bộ modpack **Prominence II: RPG [MC 26.3 Fabric]** (hỗ trợ cả **Client** và **Dedicated Server**), tích hợp đồng bộ trực tiếp với **TriHienKun Laucher**.
+Kho lưu trữ chính thức cho bộ modpack **Prominence II: RPG [MC 26.4 Fabric]** (hỗ trợ cả **Client** và **Dedicated Server**), tích hợp đồng bộ trực tiếp với **TriHienKun Laucher**.
 
 ## Thông số phiên bản
 
-- **Release Wave**: `V63` (`26.3-v63`)
-- **Minecraft**: `26.3`
+- **Release Wave**: `V64` (`26.4-v64`)
+- **Minecraft**: `26.4`
 - **Mod Loader**: `Fabric 0.20.1`
 - **Java**: `25`
-- **Client Mods**: `663` mod (kèm cấu hình, FTB Quests song ngữ Việt/Anh, Paxi datapacks/resourcepacks, shaderpacks tắt mặc định)
-- **Server Mods**: `565` mod (tự động lọc bỏ các mod chỉ dành cho Client)
+- **Client Mods**: `664` mod (kèm `thk-compat-264`, cấu hình, FTB Quests song ngữ Việt/Anh, Paxi datapacks/resourcepacks, shaderpacks tắt mặc định)
+- **Server Mods**: `566` mod (tự động lọc bỏ các mod chỉ dành cho Client)
 - **Tệp manifest**: [`modpack-manifest.json`](modpack-manifest.json)
 
 ## Cách tải trong TriHienKun Laucher
