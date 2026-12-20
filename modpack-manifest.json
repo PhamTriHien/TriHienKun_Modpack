@@ -4,7 +4,7 @@
   "name": "Prominence II: RPG [MC 26.4 Fabric]",
   "wave": "V64",
   "version": "26.4-v64",
-  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (664 client mods / 566 server mods, bilingual VI/EN quests, multi-device optimizations).",
+  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (665 client mods / 567 server mods, bilingual VI/EN quests, multi-device optimizations).",
   "minecraft_version": "26.4",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -6109,6 +6109,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/SereneSeasons-fabric-26.4-26.1.2.0.13.jar",
+      "side": "both",
+      "size": 411545,
+      "sha256": "f2c4dd3a6c6c0b7af99705e9a7534ab18bcfba4da0ba9734428c1e3abce4a019",
+      "sha1": "888c2933f5d8e6f4ee5b65588fd5c4469bcd71f4",
+      "sha512": "095609b4ed384b4c1bce3524efb2c3532451161262d9660332825177730604656e4ffe4128347de948535b7f44eb3dce0211eb165edcd556c9ccb69ec32ee175",
+      "urls": [
+        "https://cdn.modrinth.com/data/e0bNACJD/versions/i1k80doX/SereneSeasons-fabric-26.4-26.1.2.0.13.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/ServerBrowser-1.3.1+26.3-fabric.jar",
       "side": "both",
       "size": 64815,
@@ -7148,7 +7160,7 @@
       "sha1": "50744b8bed01c391a712d12577ae738c48332dbb",
       "sha512": "95627e257042d573fb201717a43c2b8fabef18630255e2722852d93eb685432002980e431fef0cb9a4c349fe609f464fc1adc41e66935021a73bf9c79024aeda",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-totw_modded-fabric-26-4-1-2-2-9a238f53.jar"
+        "https://cdn.modrinth.com/data/54eqfZSC/versions/qgncgHhu/totw_modded-fabric-26.4-1.2.2.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7987,7 +7999,7 @@
       "sha256": "ceb551439d5b8c6b8b9a241e4b1fa75fce32afbf418a920daca8ed71ee09ba69",
       "sha1": "efb2c63f775afe2374dd97b465109ed9dc89d98c",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/cd21c167b065c68da3f763db3e9fbd834941dccc/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7998,7 +8010,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/cd21c167b065c68da3f763db3e9fbd834941dccc/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8009,7 +8021,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/cd21c167b065c68da3f763db3e9fbd834941dccc/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8020,7 +8032,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/cd21c167b065c68da3f763db3e9fbd834941dccc/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
