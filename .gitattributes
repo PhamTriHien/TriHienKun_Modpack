@@ -1,0 +1,2 @@
+templates/** -text
+modpack-manifest.json text eol=lf
