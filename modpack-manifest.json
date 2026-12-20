@@ -195,12 +195,12 @@
     {
       "path": "mods/alexsmobs-2.3.0-fabric+26.3.jar",
       "side": "both",
-      "size": 27932713,
-      "sha256": "f762f15e37dd9a83ef774476e2a14594e7fc05822ce0df4926887629ef0ed043",
-      "sha1": "048a7bacb2928cdd1256e01f4de010604679718f",
-      "sha512": "83c815eb63a134b7d8f0a3e561725b6e40a4e8ed14ffaba50aaa7f3a0aaa7ce6d39f0c4506a4f0c28a8f6fb0b6ffb8713ad1285a2878f210681878aedff29dd6",
+      "size": 27723543,
+      "sha256": "8b6be5914edc886f17c3319ae003479463591cac57389dd16dd4ff83ad4e8b6e",
+      "sha1": "6a0e0a41b6ba5564168e50b8ecb6a1c9abc39975",
+      "sha512": "605027d10902b549331993bb226ed3351a9604992f00e045891c3d0d0d287cdf040f37daacf6c4e05b4b35c5b56d4d5dfd9f8685127805319c0e9ba676022355",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-alexsmobs-2-3-0-fabric-26-3-f762f15e.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-alexsmobs-2-3-0-fabric-26-3-8b6be591.jar"
       ],
       "preserve_if_exists": false
     },
@@ -303,12 +303,12 @@
     {
       "path": "mods/amendments-26.3-3.1.0-fabric.jar",
       "side": "both",
-      "size": 1246671,
-      "sha256": "363d84d69f15aeb4fe5de7bc7e83d5c3165ffce421fd6b6eef5d397321fb3c10",
-      "sha1": "8756354a84e20faaddccb8745f6afda89b12a76d",
-      "sha512": "17ef52ff7e6533afdeabb7438dbcc55d6b17af0001edc14724fd1a1b6827702b99a60280cbc6757866f464b1d4584adc537669eba216392309bcecaf95a40f69",
+      "size": 1231445,
+      "sha256": "d330e0059a4f680be7e9b42aed8eae676cde30750b5ce13be75d03128f2d0c53",
+      "sha1": "5aa240614b788c9a552eb5c2415d32a8f9b20f42",
+      "sha512": "e58290b32f2475c9bfaee8e7d16c6a5240f3e9d9e353ec83217e0dad1b93846b992e1b5a3c55717698e254e97c7bbd7bc745edb7d4e1cd2109c955c8e339b849",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-amendments-26-3-3-1-0-fabric-363d84d6.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-amendments-26-3-3-1-0-fabric-d330e005.jar"
       ],
       "preserve_if_exists": false
     },
@@ -339,12 +339,12 @@
     {
       "path": "mods/antarchy-2.5.2+26.3-fabric.jar",
       "side": "both",
-      "size": 72808910,
-      "sha256": "8054b6453452cc5cf5598b49c3045ea4120449bf28064eb931219ffffa130f1d",
-      "sha1": "320c3a0bf7e3f7cc14f7fcee8ca47dffe97fc49e",
-      "sha512": "5f708ed56094422ce2589589d56d15bd751dc87cae91880f188b4c07d1798e3b6fb3eb7b8a2398028eb949974f5566adb1173a9a1beb73aa9b44920069f141ec",
+      "size": 72808904,
+      "sha256": "3d1aa2057af0f6d3dbe8e4ec17f5809a7d6544f626e60000127dd83cd77ad9b2",
+      "sha1": "bbe6df88019eaf913994b3c72b5f507310d1b189",
+      "sha512": "759d51ddb4424da6ed3b17ef4010fabf5a0ef3c286f9ef0115668dad7fd21a9f952b653a3d6bd5e411270d5a260a902db5eb5f4721c8269ba26d2d87df5b6ed4",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-antarchy-2-5-2-26-3-fabric-8054b645.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-antarchy-2-5-2-26-3-fabric-3d1aa205.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1851,12 +1851,12 @@
     {
       "path": "mods/deeperdarker-fabric-1.4.1+26.3.jar",
       "side": "both",
-      "size": 3864146,
-      "sha256": "6b6941927350e0fe694639ca80fe7eeb7460f2806e05a170196c31ed7541f861",
-      "sha1": "f615c516b742ad2daaf825bdcc9efdeb4ab2dd9f",
-      "sha512": "558660498a9fed8eead63a3b036a992c5aaebb0c058ee2381885f7be699a32f1ef87cf87625402cbaf10d6f840c25ae36bc71c63dc7c43b02c661dccebfd6fa1",
+      "size": 3809618,
+      "sha256": "c6ba858fc3cbc2622b4e9f01ee3d7ba412617ccf6d555ffd13620337ee382438",
+      "sha1": "4d0c4eedf05070dac6d49a11a423830a665bdf66",
+      "sha512": "4885a7c05649636244cddc355bfc578205457f8c4cdeff7707b99aa0a58d580f0c44a08c20ff4498040da184f6a75e40cbb5c751b1fb1a9de412f956f0572516",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-deeperdarker-fabric-1-4-1-26-3-6b694192.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-deeperdarker-fabric-1-4-1-26-3-c6ba858f.jar"
       ],
       "preserve_if_exists": false
     },
@@ -3147,12 +3147,12 @@
     {
       "path": "mods/ftb-library-fabric-26.3.13.jar",
       "side": "both",
-      "size": 1869407,
-      "sha256": "c8b0fb90004a50979001bc18878bee5b4c38c275ec13ed0ca310af7ccd6c653c",
-      "sha1": "ddc4af0680e2d6bb899db8b4f53d560e4a0027cf",
-      "sha512": "d0b811f581cdec524e2b358844d3f39e20c7479a2ad36c4a90eb8c70eccefffa4bdf468d2f9f2787fc1b93ace7ea7cae1a85a94c89a6bea9396418e545b4ad06",
+      "size": 1865103,
+      "sha256": "6570588145882c617692abce9c3f61c1223500082cb3162df317d6b717f8e608",
+      "sha1": "b7884a8e175378a2954b00e073fe6b324315dee7",
+      "sha512": "05a19e8f905416720a48336eeccb3dbab869b6b4381c7db87f4b9c880bcb43f5fb8c95bf6151a1c580a2e1fb4812b43c2ea177f5fe65b6b322cc89d5b7857983",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ftb-library-fabric-26-3-13-c8b0fb90.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ftb-library-fabric-26-3-13-65705881.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5475,12 +5475,12 @@
     {
       "path": "mods/polytone-26.3-6.8.6-fabric.jar",
       "side": "client",
-      "size": 1694560,
-      "sha256": "c25e0077d6627e8234a02d98cf94eb27fc85c96f1a82b33bc9b0c8377ef6c97b",
-      "sha1": "3199318e0b804bc8c5042ed5767bf469a865a2f1",
-      "sha512": "b7ad89d9b1be2aa8a139bfafafda4785e041f2274aea6c43782be59f4aa0339a5d9c54740a271f9d9a2afda91655f1585c2b29c70e2583d49054445b48102644",
+      "size": 1683847,
+      "sha256": "a9bc7c4850e45819e9a329963f0e9b020cc04b16b585f0714ea85ab5df6c1000",
+      "sha1": "1ab4d0b60394005a4d042b8442b920b6310fa399",
+      "sha512": "2335bad4ef8d567143903bcca58ccffadc65d0cf7dd7173500c965b2bf20f5e630d2ee88bce68a56927cc6acf7cbd78f98af605807ffe741289fca94728281ce",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-polytone-26-3-6-8-6-fabric-c25e0077.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-polytone-26-3-6-8-6-fabric-a9bc7c48.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5535,12 +5535,12 @@
     {
       "path": "mods/promenade-fabric-6.0.2.jar",
       "side": "both",
-      "size": 4860718,
-      "sha256": "82fefde788da778c7e317492a5f4bce7e6e2a0e7f04a7a645d076fc9aba5bf99",
-      "sha1": "38d90c41ad10aa3a7624211181762ae941cfde1d",
-      "sha512": "92002d1b948e3e42080c497afb72675c75d4a4a75c2708ca0aa94461d4a76707f79282a9df6d9627662afd7c9717bd7679719af525f8995957954881e753d882",
+      "size": 4860568,
+      "sha256": "0614f24cb3967c82b94e234f36615167587c38b4c5d0dcecb5fc76f9267aed7a",
+      "sha1": "fb984eeab653b1134bbc2ce343e22fba6d5e40b7",
+      "sha512": "327c50d78be93a2823e43070cd7d4fcf6173a13b3090dc822592b3ab70acd9807e2088bebbba4c968e16df5317dc10dac48653186fa243d3e25a39994ae6f38a",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-promenade-fabric-6-0-2-82fefde7.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-promenade-fabric-6-0-2-0614f24c.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5979,12 +5979,12 @@
     {
       "path": "mods/rpg-minibosses-2.1.1+26.3.jar",
       "side": "both",
-      "size": 4795354,
-      "sha256": "75cfb807bdda4496eab7e74d84a8587dae1fdab1e8f20254aaaf60298e14725e",
-      "sha1": "cda88d5774ee711c92920de1e4d646b48c0b42a8",
-      "sha512": "1baa4f174eeb3e2a5f4d360749860f34ffd65a6b0aced1ee4023ebdfc7905a14eadf4480a1c11324c90dceddd16c8811ca71a8dff20fccc4891ea54a448d66ed",
+      "size": 4782242,
+      "sha256": "b0c4edef9e88b4f2e84a4ce9e4fd5e2bcdb3482016cd3fd834305d4fd1db7855",
+      "sha1": "d3ae94bfee13969e4e590ccf81110e1ee745ba76",
+      "sha512": "6b3c4efcd8b12a210dd1cf4a68111b62af566d1a1a3582dc0f416b248e5c70cc5914c5c334aabcfbbfeddbddb70ceb58166756cb74abe826ee7b2463760cd6ff",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-rpg-minibosses-2-1-1-26-3-75cfb807.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-rpg-minibosses-2-1-1-26-3-b0c4edef.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6303,12 +6303,12 @@
     {
       "path": "mods/simplyswords-fabric-1.62.0+26.3.jar",
       "side": "both",
-      "size": 11803555,
-      "sha256": "ab8054258fc58d8421cdb140cbccc398a21290604192ef0cb3d9c762643c2ee2",
-      "sha1": "95b762f3fb976ea6cbca493beb3098b5e5acbfec",
-      "sha512": "50aeac4e1c3e7878cd0df2bbd4be8b86369d73d58692b5ee48fa5c68ea02adbf74659c304a9f08ee2f7aa39f9b6dd41c3fb979185fc9b4c113fb791dddfc0e5a",
+      "size": 11803559,
+      "sha256": "5392815a6d0aaa5dc0cfd0712f02f2151e455eab7eb5f2e325c130827be09104",
+      "sha1": "464c934b78dbf28abe5cce8991ddbf962039015b",
+      "sha512": "80080d4841e38d04e7cedd314c3f92cd8ddcd3a9b8a78553a6fdf5dab0f13428f924802960fbbbeea8161bcac85b8a2e9d09462fd0fb2ce9629e153304e11eec",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-simplyswords-fabric-1-62-0-26-3-ab805425.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-simplyswords-fabric-1-62-0-26-3-5392815a.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6531,12 +6531,12 @@
     {
       "path": "mods/soulslike-weaponry-1.4+26.3.jar",
       "side": "both",
-      "size": 54534764,
-      "sha256": "769176d77bb1b0509af404c11fcbbd94b6b58a8f28d244643e3485ccdb5bf213",
-      "sha1": "8d9a518cdd33de52d2f5ed651db5b9fb7bdd7234",
-      "sha512": "55bd5761c619f9362fe4d0321f70dc0866a6cf450b3190f1cb453ddc7053f103f2102d5c16f146a18d33470d6ac94e9add9f2487a045798e847dd2bb2f09e0d7",
+      "size": 54483804,
+      "sha256": "f952b9540d3c6bcc5b222618ac7b899be9b2fe9c4a40930dcd523a18acf4c6ea",
+      "sha1": "56ff4bb79047ba3b0eb0d2f2370b2d7991c41f44",
+      "sha512": "357019052c2d6e6603457c1d036e3acfa2203f0f98ab6dba00cb404c66452b5d08cbd193cc3fb1e942f0b2de97f645a52b1f6c0a2d2d11bf7607e5980d023717",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-soulslike-weaponry-1-4-26-3-769176d7.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-soulslike-weaponry-1-4-26-3-f952b954.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6987,12 +6987,12 @@
     {
       "path": "mods/the_bumblezone-7.19.7+26.3-fabric.jar",
       "side": "both",
-      "size": 9417710,
-      "sha256": "c141e519f9d72b7504972b539ff5d2e78c0a0e8dce97a3ecd071683bbcf90c36",
-      "sha1": "49219fd864ff0805777a2e731a5715ab9a4e3f91",
-      "sha512": "69b2872ed3b705d4bc60f13d07021d17686d36d2b274f0ddba8e7d330bc3238e80168fd7dff800895b0e18d3c755cdba563e9eeb19181d42197610251800ae6b",
+      "size": 9417357,
+      "sha256": "107701533761a953f809481bde5fcbf0908612c8c1e973ab5609099ab682eae3",
+      "sha1": "4a4178385230bbc4a19548f17447ab038a8c6a6c",
+      "sha512": "f090dcd66b45c3808ab2f730f6223ca5e17a9be874558c4b5f8569959e0bbb17bf87367ecd03f8b1c4f8474e000a4f23dc43f8eeeb38587a033f6d0f137e1e96",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-the_bumblezone-7-19-7-26-3-fabric-c141e519.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-the_bumblezone-7-19-7-26-3-fabric-10770153.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7023,12 +7023,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 246269,
-      "sha256": "31c6082a3aa677aa6cf311f2ea95cc4d22ca8a61c5971bbbbf47f9f9b8b911a1",
-      "sha1": "0288d96fee011397de3061929bec1e62c7b035c4",
-      "sha512": "e4a4b32a162aefa8c7213d2d006730ab32da8f43e50245276635422d931494b4cac68cefbb22a4f0a07e50c873dec6d2361c0353ce4c2ca59322fcf143105bdf",
+      "size": 251510,
+      "sha256": "fff757fa0d31a70418a58c00b8329e2936ab824fd2b67810f88457863bdb08a3",
+      "sha1": "f282edfe6abac4b8d3d58226652e56a2e38dbe90",
+      "sha512": "04e0bd7ca756ae3546db3b14be563816f8747caeb88aec2f35b98326ad555c39071eef58cf8a6bdd9c17cdfed48a7bed425d660e474f31c04b1378cc1f702b29",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-31c6082a.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-fff757fa.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7107,12 +7107,12 @@
     {
       "path": "mods/toms_storage_fabric-26.4-2.13.0.jar",
       "side": "both",
-      "size": 853783,
-      "sha256": "419ce1b8076e901290653386e22d7001b40bcf7703cee50dbc32d6e46c49da67",
-      "sha1": "90d6a1effed1d6a840338922c555876d3d2c4928",
-      "sha512": "fb190d3946b566f554b893e37a9137abd0b80af217aea20f06243ac597faa2eda127b0caf9a44ffe66aa9dbda5c2684ca982f36f160b7fec97492a817b1aa3db",
+      "size": 853736,
+      "sha256": "2e84f42a8c5f7c64aa73384902b8f3b0f9f7168e0668ceff9672ca22c305757e",
+      "sha1": "adddef0e733687dd0630a73be49d58ca650b9deb",
+      "sha512": "417a3b74c0e6f08ed71c9d305465d5a5ec18c8405040221cc4281c9c3872798a59d45c106a4fd3209c22cd934663c6b550dcaa8d909520da6cf9f294a426f6db",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-toms_storage_fabric-26-4-2-13-0-419ce1b8.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-toms_storage_fabric-26-4-2-13-0-2e84f42a.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7515,12 +7515,12 @@
     {
       "path": "mods/void-dimension-1.0.9.jar",
       "side": "both",
-      "size": 10581891,
-      "sha256": "3e16a2ab09709f07710ba9f2f14ed3eebeadcbaaf485df5aec1e4b87ab5bbf1a",
-      "sha1": "7216ab674c014ae8835e74a941bb5983eab41880",
-      "sha512": "4f927465fb59e9054a7215725c973f2871c7ef7ab1bbcd67972629d7629af2ab7c027ec4fdf44fce5e536f1ec0600231acefdcdb8841854a407f143c5aad871b",
+      "size": 10582487,
+      "sha256": "e156c47c32cb3553e90c981afb41f7e876c2919708e754d06a298127653fcc55",
+      "sha1": "158f0b352cb510d921fd087e40f8a15373819bff",
+      "sha512": "ea0f62bfeefd749f6eb7b5f9c478b64bd79caa3a10a15fbdb486eaa9a100246f45eb7c5aa0d1e7ef221e0c739fac7293763fd9636e722440c785d512ab7713b2",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-void-dimension-1-0-9-3e16a2ab.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-void-dimension-1-0-9-e156c47c.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7587,12 +7587,12 @@
     {
       "path": "mods/WilderWild-4.3.3-mc26.3-fabric.jar",
       "side": "both",
-      "size": 45906332,
-      "sha256": "87a135ccacc9f11df37d7e2161accca8aaa08a976ce8cc216c9a17ce43fbf0aa",
-      "sha1": "bed8b8afdedca55159f2928cedead9dfa52e9fc3",
-      "sha512": "a231e8870d2359bcb52ada57a40b1d1ad4b2cac9a990a065f34cb12068431cc90c7dd4b224619d3ce978d3362678410f107bc947ec310e93b84a143590e8c490",
+      "size": 45748305,
+      "sha256": "17bf0f900ad4542ada02e35c0036eed53d4011ab44776ee79fba9c3c1baec7ce",
+      "sha1": "44c161019b8fc0067a763fe404b309bea4ce5b34",
+      "sha512": "c3c5c4b593173848c24a13e2361dedbfb98ab0c0f1cc786cd966090052d08ae02e8d0d26d7e337c1b457bf7bad7e1485c1728c3ebde7c6e511583b94a00390a0",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-wilderwild-4-3-3-mc26-3-fabric-87a135cc.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-wilderwild-4-3-3-mc26-3-fabric-17bf0f90.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7994,9 +7994,9 @@
     {
       "path": "server.properties",
       "side": "server",
-      "size": 332,
-      "sha256": "e55b7a5a20f74d334c673dbba238cd99450c1729040e24388425171cd2d2265e",
-      "sha1": "d2de94388b8aab488982948b4403d6c630dc147c",
+      "size": 373,
+      "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
+      "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
         "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/trihienkun-modpack/templates/server/server.properties"
       ],
