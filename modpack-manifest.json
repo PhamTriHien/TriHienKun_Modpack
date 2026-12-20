@@ -7983,9 +7983,9 @@
     {
       "path": "options.txt",
       "side": "client",
-      "size": 22613,
-      "sha256": "01c73a75a50932ae612958af33dca505e8e31e53897f117a6b3b017503bed8b0",
-      "sha1": "da306abf913e2291ceba23372c47fab8f9da4355",
+      "size": 22122,
+      "sha256": "ceb551439d5b8c6b8b9a241e4b1fa75fce32afbf418a920daca8ed71ee09ba69",
+      "sha1": "efb2c63f775afe2374dd97b465109ed9dc89d98c",
       "urls": [
         "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/trihienkun-modpack/templates/client/options.txt"
       ],
@@ -8040,8 +8040,8 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4419470,
-      "sha256": "e7ec44d3e152f6119b0b377394d400092880ac37c210b9b33a6b95437035ee42",
+      "size": 4475871,
+      "sha256": "866c8769b8ce9cc0fd6dc5e91c4af3a5452e05b432ac00da61288b913a495ebc",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-shared-v64.zip"
       ]
@@ -8050,8 +8050,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 442137,
-      "sha256": "d5b16fc9a175766d764e5eb2c3eab6a39fc3615740196ec4427d069743a2473a",
+      "size": 423966,
+      "sha256": "96fe314d176418ffbe4e150d982d8c32554657e24cb09935e19c309fd3dd0c85",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8060,8 +8060,8 @@
       "id": "config-server-overlay",
       "side": "server",
       "extract_to": "config",
-      "size": 509628,
-      "sha256": "60ec20ecd7d839cdfba976c8b35f0307b85cfc063a7a64d47be1708748c42d8a",
+      "size": 490241,
+      "sha256": "1d5925fc6376b2729170a5f3211b4fde37284a25f9f64c2e3afc46be14906bda",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-server-overlay-v64.zip"
       ]
@@ -8070,8 +8070,8 @@
       "id": "paxi-datapacks",
       "side": "both",
       "extract_to": "config/paxi/datapacks",
-      "size": 2202734,
-      "sha256": "2d02fcd720664bdb8fa4184f89f6d21b2b68b1a6e608b1ed2e3029bb7e098e12",
+      "size": 2208973,
+      "sha256": "b694708fb194a657721db165fc9910b5b8d176bc6e8a70d9d053a9cbc3b8a103",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-datapacks-v64.zip"
       ]
@@ -8080,8 +8080,8 @@
       "id": "paxi-resourcepacks",
       "side": "client",
       "extract_to": "config/paxi/resourcepacks",
-      "size": 3972433,
-      "sha256": "a3508ac9849c8567a3ae8ccb879f6d15f0f177e15c029b1534bd06cbfd0e50b2",
+      "size": 4049911,
+      "sha256": "989ff93264415631edca1728ca57b21a6db8f733e31f3b2910da16ca6af65ad6",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-resourcepacks-v64.zip"
       ]
