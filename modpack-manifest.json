@@ -4,7 +4,7 @@
   "name": "Prominence II: RPG [MC 26.4 Fabric]",
   "wave": "V64",
   "version": "26.4-v64",
-  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (665 client mods / 567 server mods, bilingual VI/EN quests, multi-device optimizations).",
+  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (664 client mods / 566 server mods, bilingual VI/EN quests, multi-device optimizations).",
   "minecraft_version": "26.4",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -6411,12 +6411,12 @@
     {
       "path": "mods/smart_tooltip_scroll-1.1.1+26.3.jar",
       "side": "client",
-      "size": 79254,
-      "sha256": "4d690d8c0e603a4c251e24cbeeb71cdb61f97d48172668d42b6a5760b1356e03",
-      "sha1": "5a99dc08c3f03a60e68c3610337a2cf261e89b18",
-      "sha512": "b23123f5acc30761a9069c7d3a79bef29444a7e90e7cf3722c659ed25dbd5add16bb5adba0795fe8231499907c80c74633acc7963f157674d3ba880d3f32b045",
+      "size": 79108,
+      "sha256": "21f21aba83f2d33f15bae84e92fabb56503df1176c56d43e56c1aa08103182e9",
+      "sha1": "d4e75dfd4c3cbfc08b5b0f7da1ad0cc20a7a1ff9",
+      "sha512": "4d26b8eb2c681814adf65790580298d70a19e7b2e1f1e91b46d28cad8831ab298de01b33f3954778d1673752faa4c2c8d431b38687c727dd7ccb3b4fbf0bde94",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-smart_tooltip_scroll-1-1-1-26-3-4d690d8c.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-smart_tooltip_scroll-1-1-1-26-3-21f21aba.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7035,12 +7035,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 251510,
-      "sha256": "fff757fa0d31a70418a58c00b8329e2936ab824fd2b67810f88457863bdb08a3",
-      "sha1": "f282edfe6abac4b8d3d58226652e56a2e38dbe90",
-      "sha512": "04e0bd7ca756ae3546db3b14be563816f8747caeb88aec2f35b98326ad555c39071eef58cf8a6bdd9c17cdfed48a7bed425d660e474f31c04b1378cc1f702b29",
+      "size": 251536,
+      "sha256": "c03408b2850d7a37c08a068ae17820715619fbeb7f15a695e072fdd443b54f48",
+      "sha1": "d02879f839f1a73ddf0c68ec82f28807012505cc",
+      "sha512": "af74b0311dc6a2c41bbe24d3ec309d3c283903f952822061f4da4324c26d528f7b7578a933fb1a6b33e84e86d08b984251362e4878501b8011a9416421f91890",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-fff757fa.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-c03408b2.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7509,18 +7509,6 @@
       "sha512": "754eeb37723bcc9aaf85d63aa869d7ee1548f79a54fed7266119eee9eeb3a8b8d6d8ebe3673e5da42422723af85bbd8dce9744005ca6bc4f5592ffac2a1477ec",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-vmp-fabric-mc26-4-0-2-0-beta-7-239-all-ab7d882b.jar"
-      ],
-      "preserve_if_exists": false
-    },
-    {
-      "path": "mods/voicechat-fabric-2.6.28+26.4.jar",
-      "side": "both",
-      "size": 5768932,
-      "sha256": "e67349df27769c0abdc89d760b3205a579f4e04a778e4dc80e5ba344a6cb3fb8",
-      "sha1": "2f3ccd5a20d669881c9178f4bdc7c2dfae8ddcaa",
-      "sha512": "2ec6b8e127f9505ff668495d615912ec5ae9e56db44e286710fb47e01bbb58face69d885ef4fdc199cc58884f99565099d196df612405d57c4d12e31e035c1cd",
-      "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-voicechat-fabric-2-6-28-26-4-e67349df.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7995,11 +7983,11 @@
     {
       "path": "options.txt",
       "side": "client",
-      "size": 22122,
-      "sha256": "ceb551439d5b8c6b8b9a241e4b1fa75fce32afbf418a920daca8ed71ee09ba69",
-      "sha1": "efb2c63f775afe2374dd97b465109ed9dc89d98c",
+      "size": 24483,
+      "sha256": "7f4b01a491c371a5593073ff36af29694a4e415be4389f972adb75d88792798b",
+      "sha1": "cce0515ee8f15d34cc6117b0090e51e7ab2d5856",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8010,7 +7998,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8021,7 +8009,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8032,7 +8020,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8062,8 +8050,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 423966,
-      "sha256": "96fe314d176418ffbe4e150d982d8c32554657e24cb09935e19c309fd3dd0c85",
+      "size": 419379,
+      "sha256": "c372ea819301e6036e262d39e9cc9878b3182cd85382422c1d5cd1dcecfad719",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8092,8 +8080,8 @@
       "id": "paxi-resourcepacks",
       "side": "client",
       "extract_to": "config/paxi/resourcepacks",
-      "size": 4049911,
-      "sha256": "989ff93264415631edca1728ca57b21a6db8f733e31f3b2910da16ca6af65ad6",
+      "size": 4120700,
+      "sha256": "d5a23acf83c0e16055b98c66d2bc4360fbdab6e2a51142ec49f28733b4887309",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-resourcepacks-v64.zip"
       ]
