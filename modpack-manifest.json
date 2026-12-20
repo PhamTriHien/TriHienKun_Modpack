@@ -4971,12 +4971,12 @@
     {
       "path": "mods/Necronomicon-Fabric-1.6.0+26.3.jar",
       "side": "both",
-      "size": 37337,
-      "sha256": "acf98c4a419de3b8a934e995283f62c9caba65b2ec3a8f253c061da20cfc93a6",
-      "sha1": "5e35209ccb5ecb8d746fea62eb82ca7d6cae877a",
-      "sha512": "f235a32d61bb014c47b58f18b623e4d1098dba56820478d92dc25b21ba21a9de1c8967048b31ac7503c486306ec2e1d17c43c37684ed243c28ff6a46240d4988",
+      "size": 37320,
+      "sha256": "c885e62b64bbd8989cc3fbb38b56550578c5466d331244a35d38638af91eb41a",
+      "sha1": "4368ce482a740f346c73307d47c32d9644ad4769",
+      "sha512": "6f78c83d737aa4ba4460226c64b9814ebc5642ec13326435dd62925ae2208916bc1150a4f4af4e151d7f204af657567ba71d6a9325629246ea54bee21b39b579",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-necronomicon-fabric-1-6-0-26-3-acf98c4a.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-necronomicon-fabric-1-6-0-26-3-c885e62b.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7999,7 +7999,7 @@
       "sha256": "ceb551439d5b8c6b8b9a241e4b1fa75fce32afbf418a920daca8ed71ee09ba69",
       "sha1": "efb2c63f775afe2374dd97b465109ed9dc89d98c",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8010,7 +8010,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8021,7 +8021,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8032,7 +8032,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5a2d91188e06bc607ba0ea60a0d83102d6358a37/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/fac53be99482e827aa5321e086b53e2dfab5bdaa/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
