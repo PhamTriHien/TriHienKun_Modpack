@@ -5804,7 +5804,7 @@
       "sha1": "634c3738a4d99905ed325807a0c04df40a7164fe",
       "sha512": "7fe9ce211b69d4f193b720aceab4176295da4be5c8bf9439580b747bf3c9ff0e6cea8548edd3c00d0287fcfca3c1e4516d53d2ac73e400cec64507862ea9958d",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-redirected-2-0-1-26-4-fabric-59ad13f3.jar"
+        "https://cdn.modrinth.com/data/hhnR8xqU/versions/VRaZLEoW/redirected-2.0.1%2B26.4-fabric.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7987,7 +7987,7 @@
       "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
       "sha1": "08c4b817d71284458da41b705d40e5045170223b",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c8c6b5389d5022c1e49989c311018186bec5606f/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7998,7 +7998,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c8c6b5389d5022c1e49989c311018186bec5606f/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8009,7 +8009,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c8c6b5389d5022c1e49989c311018186bec5606f/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8020,7 +8020,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c8c6b5389d5022c1e49989c311018186bec5606f/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8050,8 +8050,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 419839,
-      "sha256": "7e40af64d8c3cb363622d421829fafbb6097f57e8ac40f1c207a955cec1880b5",
+      "size": 419840,
+      "sha256": "66eed7a588465fb4f9f188b0db0eb31a43021d4a1110eafa347938c455cc9332",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8081,7 +8081,7 @@
       "side": "client",
       "extract_to": "config/paxi/resourcepacks",
       "size": 4120700,
-      "sha256": "da409c838a16d72e401ece313b5c71256f2b91f898d60ae5f6066cd2d88bd0c6",
+      "sha256": "b02008fb0745f9d275b71efe0d508031f1ea4f2e2df2b67ff646f2f6b3de2eaf",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-resourcepacks-v64.zip"
       ]
