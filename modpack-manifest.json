@@ -1791,12 +1791,12 @@
     {
       "path": "mods/daycounter-4.jar",
       "side": "both",
-      "size": 3669,
-      "sha256": "8ec0e10fe1d4387623fd7cfc614005699766788b07008a5dc89a64143247c49a",
-      "sha1": "6eb29784a36c0379befc5ae5ba2803652e646209",
-      "sha512": "e77989838bc6a22263ddaed3cfdfc3d133709e259eb30afb3681cc579442ba1a46cb464b4dc67385a208a42f0a61db349384e33433b2215e6b002e62958fec32",
+      "size": 3716,
+      "sha256": "5b5551dae5db4f078095a72b797bb5644ccc080f85f2955f91b8b98801f5a5a8",
+      "sha1": "a25fdd90924c69954f8b75b325589e38fd45b2fe",
+      "sha512": "e7794fb249c2c3ba2f6659360a05627a8f7c328f5edc2064f24b4a0931b603b6f824738f9693c1a692046e41c2001445f85385a1584c841bfd00e7e8cdc51e2f",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-daycounter-4-8ec0e10f.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-daycounter-4-5b5551da.jar"
       ],
       "preserve_if_exists": false
     },
@@ -3759,24 +3759,24 @@
     {
       "path": "mods/IronChests-3.0.0-26.4-Fabric.jar",
       "side": "both",
-      "size": 212499,
-      "sha256": "fcf687affaf6d6248c3e01199ae32f1b4d147f136f3b1ca7d20411e5de5b8f38",
-      "sha1": "3efdaada57a97c470506812c5494051b6e97781d",
-      "sha512": "831ff7792bda50309a287e3808322f86f8efe396a7ed684d09eac5aafbbc7b41ea9c31d9ed5414e97e06959f7451de286f6ce632ac1867339ec3d09833ed6d5a",
+      "size": 213467,
+      "sha256": "c114837b0d9728792cb49e809cd323581ade668bc8f2b0597d216c663681f4ff",
+      "sha1": "e71fc85c8f7919ef979dd38862eab673546aa9cb",
+      "sha512": "0bcbee12a99d555b33e10faaad5177d03e02a3cfcd364af63c4e0c78b985cd7a73475ef47c371e0eea81116f6daf06119619c49e249f5159cc9c7362fc4eaf30",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ironchests-3-0-0-26-4-fabric-fcf687af.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ironchests-3-0-0-26-4-fabric-c114837b.jar"
       ],
       "preserve_if_exists": false
     },
     {
       "path": "mods/IronCore-1.0.0-26.4-Fabric.jar",
       "side": "both",
-      "size": 151028,
-      "sha256": "86743849304eb212a1e6e2572110e6e46c48695137b054f0a4b676b41c9e0e99",
-      "sha1": "7defef27375796ffacf3f97c0a97884268f7f0c6",
-      "sha512": "c326f948e401c6033a24f9afe6cbba7f7b28a7715cd60d62dacd1eacf6e18d401a2bd1413074e88287fdf6a2bee54cf864188791e46b3726f62132434e7c775e",
+      "size": 150156,
+      "sha256": "d1ae89b8705fda89061c17d43949520ee51cebd1fbcc349b1458755c949bb0e8",
+      "sha1": "e0d2b637c8d3b7f4cb32acb2a44aad18e4b798bc",
+      "sha512": "01709db1ec64e6338407d5226d2cb3345447f8a98fb227f6beb236e45e7e86503118004d67d7d0c8064108ec322dc9d954029b155c41865185a9bd633a4da146",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ironcore-1-0-0-26-4-fabric-86743849.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ironcore-1-0-0-26-4-fabric-d1ae89b8.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4479,12 +4479,12 @@
     {
       "path": "mods/medievalweapons-fabric-1.8.1+26.3.jar",
       "side": "both",
-      "size": 1628758,
-      "sha256": "b68f85c13a322a22dccfaa9762ea333f99e2eddbf517c31c3a946b6aab02bb57",
-      "sha1": "9d30955ab5c919a93064fb019b6b26d1f80058ec",
-      "sha512": "625af3c079396af645a57b6b8f285feb0690554514b1b8929926d14dc81eb1efb313643d302def203d5f4aa35e29ee36feb6e8ff2127452bb4d574ba799e3967",
+      "size": 1634463,
+      "sha256": "5d4023d2dabb595ff6863016c459e17fa2a008d20a7cdebfb9dba933846958f4",
+      "sha1": "dc206326da60798e762c03a76e4e59fed770cd83",
+      "sha512": "a38307ad2e1313651d24ca58c26b3c6cdc718b29e77afd20fec19d9876c65f0307e91ea5797c45a3eabd6b05ddb982cb887190a6a0089548e95d690c441ab766",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-medievalweapons-fabric-1-8-1-26-3-b68f85c1.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-medievalweapons-fabric-1-8-1-26-3-5d4023d2.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5211,12 +5211,12 @@
     {
       "path": "mods/open-parties-and-claims-fabric-26.3-0.33.0.jar",
       "side": "both",
-      "size": 1947412,
-      "sha256": "b6d1653c70e95413397eb7af063f4b9dbf2f15becc6e97f6c4f921ff26b07d86",
-      "sha1": "17bd179b23ff61f7f520d8087926171192ae0db6",
-      "sha512": "492e32b7f356af80ad916f7e3b64a27257fc5f097bc651f422657341dcd164ba53d7a1358750d3a0cd31326295ad85306be5a698b33873604514f21a490556dc",
+      "size": 1927562,
+      "sha256": "7f603d1a69fb72afd384044058ad09af80d1ded91a0b0a567dcd44d6c465e40d",
+      "sha1": "ebbb565237cd696ffbfb9b4f31b23bb23da3c5f5",
+      "sha512": "c6855b9e153f511f3f81b355bbb6e06db6d82c6f753c951500d538f881e887b4cdf52958c417403e9e71fe6671dfaa4eb131786df5b028b278aab0a0bf9dd99f",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-open-parties-and-claims-fabric-26-3-0-33-b6d1653c.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-open-parties-and-claims-fabric-26-3-0-33-7f603d1a.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7987,7 +7987,7 @@
       "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
       "sha1": "08c4b817d71284458da41b705d40e5045170223b",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b4adcadb6563a62bb8d97d6ed93d733b9fffee37/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cdb7e0bae8c24d53e2918ebba59b835b850b629/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7998,7 +7998,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b4adcadb6563a62bb8d97d6ed93d733b9fffee37/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cdb7e0bae8c24d53e2918ebba59b835b850b629/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8009,7 +8009,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b4adcadb6563a62bb8d97d6ed93d733b9fffee37/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cdb7e0bae8c24d53e2918ebba59b835b850b629/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8020,7 +8020,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b4adcadb6563a62bb8d97d6ed93d733b9fffee37/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cdb7e0bae8c24d53e2918ebba59b835b850b629/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8050,8 +8050,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 420504,
-      "sha256": "0c96a0775d296de2aac115869dabf83756cf37ee42727304502abde72545de90",
+      "size": 420514,
+      "sha256": "04203a9771d9db27a8f117c801c6a0e8f27048cb1fb431fc86fde37c6ab84f13",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8081,7 +8081,7 @@
       "side": "client",
       "extract_to": "config/paxi/resourcepacks",
       "size": 4071017,
-      "sha256": "50ea8bd2fe6695bdd9b49a240e9afa564e298bc622cde26492cee228869e4425",
+      "sha256": "df0301af1c05dbb1853e3c642dffb3ae8640196fefaa384ce9b75ba66ea01cf9",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-resourcepacks-v64.zip"
       ]
