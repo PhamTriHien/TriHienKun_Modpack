@@ -3232,11 +3232,11 @@
       "path": "mods/Geophilic v3.7.mod.jar",
       "side": "both",
       "size": 1116491,
-      "sha256": "a3063bfa97c0270ca5f9db8225bb07024e32eff7b442f91365c57b715ce5473f",
-      "sha1": "04b6e782c8ab22456029a7b715bd4ccb27a0458b",
-      "sha512": "2fe147ec3cf6d855283a5b03d3b72972874059f26be5a61580ad2ac54b3f911a2bfc18c4cb1abbe49e8b66d5ed8c9a621e431856c7524f1bbf163cf3e6762a5c",
+      "sha256": "f8a40c1ca77baca4771129ffff9a7035ae207e95366880eb60adc041bdd7fec7",
+      "sha1": "242d63dff8a0ead1c85d693b97d0ad4b197d51ff",
+      "sha512": "bafa2c67a888e909012184d0dab1b89c0d52a1a84b470b0d1a0adf03a0613f666bbf3d59355495101b37c5f1bca9dfae45aa1b1c9e00502e6d9be92448c4a518",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-geophilic-v3-7-mod-a3063bfa.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-geophilic-v3-7-mod-f8a40c1c.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4707,12 +4707,12 @@
     {
       "path": "mods/MoogsNetherStructures-universal-1.21-3.1.1.jar",
       "side": "both",
-      "size": 3915756,
-      "sha256": "9d44dc0603214524b76c1a5edcff64db40d4aa2e5b53ed45d843c74699517cc9",
-      "sha1": "a3b0566eb663e9883c2cf73d1f34b384af603fe4",
-      "sha512": "2a51f59cd31ffe912c9beb71dc62ea11918165b09f372741d2932971ddbee2158b22b7c7e6607d2996f0dd88af0632aa6a46590b86cb3ff52a2b62acd9a45a41",
+      "size": 3915755,
+      "sha256": "0678acc7734fdd4eb5910178cf7480f7b3f0baf0d7974c6cf2b586f76e3f7fae",
+      "sha1": "c98ca5abcc29995b05b94f63b51297c19622d3a9",
+      "sha512": "25dc2865082c840e708ff6d7a707d7cc4d13d4c1237885799f5f4498ed16d86aaf214ad356a79bd1005612dee0fac291c5ee308f57c718a61f577ad45fe1ca8c",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-moogsnetherstructures-universal-1-21-3-1-9d44dc06.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-moogsnetherstructures-universal-1-21-3-1-0678acc7.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5804,7 +5804,7 @@
       "sha1": "634c3738a4d99905ed325807a0c04df40a7164fe",
       "sha512": "7fe9ce211b69d4f193b720aceab4176295da4be5c8bf9439580b747bf3c9ff0e6cea8548edd3c00d0287fcfca3c1e4516d53d2ac73e400cec64507862ea9958d",
       "urls": [
-        "https://cdn.modrinth.com/data/hhnR8xqU/versions/VRaZLEoW/redirected-2.0.1%2B26.4-fabric.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-redirected-2-0-1-26-4-fabric-59ad13f3.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7035,24 +7035,24 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 251536,
-      "sha256": "c03408b2850d7a37c08a068ae17820715619fbeb7f15a695e072fdd443b54f48",
-      "sha1": "d02879f839f1a73ddf0c68ec82f28807012505cc",
-      "sha512": "af74b0311dc6a2c41bbe24d3ec309d3c283903f952822061f4da4324c26d528f7b7578a933fb1a6b33e84e86d08b984251362e4878501b8011a9416421f91890",
+      "size": 254593,
+      "sha256": "e85a46e3803d9346f7ad6a940fcc9a46a318d34e669e2a254256e72568806e7f",
+      "sha1": "d2003adeac8d34b04898fd81ee1f61b76281b719",
+      "sha512": "79fb560b46f1b1178dca89e738f85cd25f40eab8e0cfa534afeef143fe61fc372c58832a73ba90d9f4279eec6e921b3ab140b43f59b15516fe26bd3072fcf075",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-c03408b2.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-e85a46e3.jar"
       ],
       "preserve_if_exists": false
     },
     {
       "path": "mods/tidal-towns-2.0.jar",
       "side": "both",
-      "size": 456934,
-      "sha256": "bd7d7c0907dfb47925c4e0dfc8fc092aa8359c834a187728546ccbe13a79e8e7",
-      "sha1": "63734796854ee83b1c9f6fb52adcdadea81001cf",
-      "sha512": "5aaddeb007d2c4c92fbdfa28de27ab4682b510fca9117c2f0f4bd210cd2f1dd734bc0d2ce36fe78f36e9c653bc547ddd7552231a29558528b13fb2c79152749d",
+      "size": 456933,
+      "sha256": "cddaacaa1437c3df73f86ebd3f7d5bc121a912a4d21237b1fe102a82a481dd5f",
+      "sha1": "ee0d2929776fd16f32aa798ebcf991f21d5cef18",
+      "sha512": "86ee97e66c404a31a7bb6303c96f7eb121696c7638b981e4dbcb734458a9d24d10cf0ed56cd2335108435e29db1538b51a8fda1e98fd0974fdba9e10093d5c19",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-tidal-towns-2-0-bd7d7c09.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-tidal-towns-2-0-cddaacaa.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7983,11 +7983,11 @@
     {
       "path": "options.txt",
       "side": "client",
-      "size": 24483,
-      "sha256": "7f4b01a491c371a5593073ff36af29694a4e415be4389f972adb75d88792798b",
-      "sha1": "cce0515ee8f15d34cc6117b0090e51e7ab2d5856",
+      "size": 24484,
+      "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
+      "sha1": "08c4b817d71284458da41b705d40e5045170223b",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7998,7 +7998,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8009,7 +8009,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8020,7 +8020,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/10dd73575e0b4a4d533c69c4beffc18b15795e6b/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/565e0645ec7dcd940c0ce50950ccd5fbe82474ed/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8040,8 +8040,8 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4475871,
-      "sha256": "866c8769b8ce9cc0fd6dc5e91c4af3a5452e05b432ac00da61288b913a495ebc",
+      "size": 4475452,
+      "sha256": "43f511bf2ebe7b7d471a2dc2f904f4a7931a6a6a18c7b9be3d146c4a00ee8a13",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-shared-v64.zip"
       ]
@@ -8050,8 +8050,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 419379,
-      "sha256": "c372ea819301e6036e262d39e9cc9878b3182cd85382422c1d5cd1dcecfad719",
+      "size": 419839,
+      "sha256": "7e40af64d8c3cb363622d421829fafbb6097f57e8ac40f1c207a955cec1880b5",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8060,8 +8060,8 @@
       "id": "config-server-overlay",
       "side": "server",
       "extract_to": "config",
-      "size": 490241,
-      "sha256": "1d5925fc6376b2729170a5f3211b4fde37284a25f9f64c2e3afc46be14906bda",
+      "size": 490665,
+      "sha256": "40605e23ad86434a64060d14f59b73ebfb41dde74b9b8a4a266f06edff10b754",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-server-overlay-v64.zip"
       ]
@@ -8081,7 +8081,7 @@
       "side": "client",
       "extract_to": "config/paxi/resourcepacks",
       "size": 4120700,
-      "sha256": "d5a23acf83c0e16055b98c66d2bc4360fbdab6e2a51142ec49f28733b4887309",
+      "sha256": "da409c838a16d72e401ece313b5c71256f2b91f898d60ae5f6066cd2d88bd0c6",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-resourcepacks-v64.zip"
       ]
