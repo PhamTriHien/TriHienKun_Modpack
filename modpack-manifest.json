@@ -4,7 +4,7 @@
   "name": "Prominence II: RPG [MC 26.4 Fabric]",
   "wave": "V64",
   "version": "26.4-v64",
-  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (664 client mods / 566 server mods, bilingual VI/EN quests, multi-device optimizations).",
+  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (661 client mods / 564 server mods, bilingual VI/EN quests, multi-device optimizations).",
   "minecraft_version": "26.4",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -657,18 +657,6 @@
       "sha512": "0fc625c6fd8a3807e45bba8343263fbbbc5ac293fa4f8747f93e77800850fc91f3cf85212f08ab7a034ea3db4355736dcdb7088fb8860ff560fbf71f02cd85d1",
       "urls": [
         "https://cdn.modrinth.com/data/7zlUOZvb/versions/PfTyfrnm/azurelib-fabric-26.4-4.1.12.jar"
-      ],
-      "preserve_if_exists": false
-    },
-    {
-      "path": "mods/BadOptimizations-3.0.2-26.1-4.jar",
-      "side": "client",
-      "size": 75840,
-      "sha256": "ccb5d7705c165d592daedccf20eb0c2bd34d574aab9d8fad4f12066cb4a4ebc5",
-      "sha1": "15318ff3be3f899c9aa79edfcf6b197f226e9117",
-      "sha512": "d4640dbfc32e2e5fd5936752d5ae15810504c959b0839b9a3615a26732685c386f8fd9099c43442324213e054bfc10cb378bcc343db980cbdf188b60ace3e9c3",
-      "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-badoptimizations-3-0-2-26-1-4-ccb5d770.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1869,18 +1857,6 @@
       "sha512": "7b63fa92c9a296af55df13b3cb64cef79ceb00a91dfa0b3ca35785aacbdc28e52b92fe83cec3a29eec97280d976e611de9ac954544b298254b5aca2dcb657f11",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-derelict-fabric-2-1-0-26-3-1aa43f9d.jar"
-      ],
-      "preserve_if_exists": false
-    },
-    {
-      "path": "mods/despawntweaks-2.0.0+26.4-fabric.jar",
-      "side": "both",
-      "size": 37708,
-      "sha256": "331c9226c7716129b3b1cc06ffa71787f59f00b9e53e77f35c796c139da6f7b7",
-      "sha1": "63e546b62ff8dfb3c5bcfcced921081e4417489e",
-      "sha512": "2af99da0fd60fa2e55de18d28f8073e528383fb7b0a061b224209b1204670cdff90f591e927ab6afa23d697f6d5b8d4226ac3f349171cbf6c001455d082a6799",
-      "urls": [
-        "https://cdn.modrinth.com/data/ahQrpeXp/versions/AyUae0dD/despawntweaks-2.0.0%2B26.4-fabric.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6433,18 +6409,6 @@
       "preserve_if_exists": false
     },
     {
-      "path": "mods/smoothchunk-4.4+26.3.jar",
-      "side": "both",
-      "size": 16494,
-      "sha256": "8c7414ed254072b88add443de6e66f666b391a64249edafcdf31a84bc5455cd3",
-      "sha1": "e55fb21ed3bd2ba197632f350f1530159a40292f",
-      "sha512": "1bac38e136ccf1892fabaf3d022a7e3b80d077b1525e544a3c5195dadbab17ac63efe593b4df4c1e1a2345b00899739525107abc0fdbe58596b73e85b9869c24",
-      "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-smoothchunk-4-4-26-3-8c7414ed.jar"
-      ],
-      "preserve_if_exists": false
-    },
-    {
       "path": "mods/snowy_tents-1.0.0-fabric-26.4.jar",
       "side": "both",
       "size": 9137,
@@ -7035,12 +6999,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 297386,
-      "sha256": "69be5c3e829306d4ca81f4712373f6fcb95b62358377d50100c6606031e5503b",
-      "sha1": "39229d549a76ac9aef61eddae532cbf4f3cc5ed8",
-      "sha512": "a814bcd69a13325e6e59ae83db2ccbc55a08a8191e53eced78adc407f0220ce8162d05a55cdbb30bc5ade96c1a3acaa7c9e8ec1895614092bdac7047e43a4a02",
+      "size": 316723,
+      "sha256": "848a3789dc120b00dca626faa3d12066a6d66a01f6a4c18aaaeb41ce8b00a797",
+      "sha1": "154a06c7f224ddecd6d16da68ac8c53fa34e8b2f",
+      "sha512": "0287e4d30c3a75ca65115452ac6cccdbc05fc796d970b263efd5b3706d540b017ceb53983c9fa83c6b1c7afc98ec8c7cf0b37dbb960a775ff33260cb96753c51",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-69be5c3e.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-848a3789.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7987,7 +7951,7 @@
       "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
       "sha1": "08c4b817d71284458da41b705d40e5045170223b",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/1731d07caea01121a015b4c10300026f0a5f466c/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7998,7 +7962,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/1731d07caea01121a015b4c10300026f0a5f466c/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8009,7 +7973,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/1731d07caea01121a015b4c10300026f0a5f466c/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8020,7 +7984,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/1731d07caea01121a015b4c10300026f0a5f466c/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8040,8 +8004,8 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4474691,
-      "sha256": "232b0e35bf4635713b43dda254979edfe76c7310426fe92195e8d2620d2ceda8",
+      "size": 4471770,
+      "sha256": "1478c47dc615be74f52c40d1bc9b4dde217d83abf265b47382aeeb3a2cd70957",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-shared-v64.zip"
       ]
@@ -8050,8 +8014,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 420525,
-      "sha256": "9e04cb428374c66bd8b320a67fb064f71649af08a5ba24faa301dcde317f5e43",
+      "size": 421200,
+      "sha256": "3ef32060623ccef92ce146a4b4ca09ef1b20e75e7d120a42e832c85d2ae883b0",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8060,8 +8024,8 @@
       "id": "config-server-overlay",
       "side": "server",
       "extract_to": "config",
-      "size": 491036,
-      "sha256": "49c8f7e6f373705688b8f50362b0cefd5c16aabd432e81f2281ddc984fda5ca8",
+      "size": 493076,
+      "sha256": "a12df66c76ca6e1df0cdccc605f2430af2775ca017c3f38e6f103a1a1a8ea60d",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-server-overlay-v64.zip"
       ]
@@ -8070,8 +8034,8 @@
       "id": "paxi-datapacks",
       "side": "both",
       "extract_to": "config/paxi/datapacks",
-      "size": 2209702,
-      "sha256": "671b042e7bbbb3ef03f957d8dedae160519e47e9c6e8f0b6a28227eae55bc9ff",
+      "size": 2210002,
+      "sha256": "f0efb632fb59050e492e63a46d21beba9ad740e1729888c17d8c671c50cb4643",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-datapacks-v64.zip"
       ]
