@@ -7035,12 +7035,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 287741,
-      "sha256": "c3f622509f86f8eb0b5c5b76ba0757b30fbd44637970aa39aa25b4bad26479af",
-      "sha1": "3a97c04e3374138429c75e9d9647dad5aa6dc5be",
-      "sha512": "b86f7fd136952cdb065e60759a878fd00c1720552026ebecb88b517bdef736ae1f46c8143a80b93e5e7b13f36fc3c8e5f4c56d5de1ecd34b5580897e1a282782",
+      "size": 297386,
+      "sha256": "69be5c3e829306d4ca81f4712373f6fcb95b62358377d50100c6606031e5503b",
+      "sha1": "39229d549a76ac9aef61eddae532cbf4f3cc5ed8",
+      "sha512": "a814bcd69a13325e6e59ae83db2ccbc55a08a8191e53eced78adc407f0220ce8162d05a55cdbb30bc5ade96c1a3acaa7c9e8ec1895614092bdac7047e43a4a02",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-c3f62250.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-69be5c3e.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7987,7 +7987,7 @@
       "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
       "sha1": "08c4b817d71284458da41b705d40e5045170223b",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/13eb1431a38c829b369851385e2cbb0197c1a9df/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7998,7 +7998,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/13eb1431a38c829b369851385e2cbb0197c1a9df/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8009,7 +8009,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/13eb1431a38c829b369851385e2cbb0197c1a9df/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8020,7 +8020,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/13eb1431a38c829b369851385e2cbb0197c1a9df/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/7e66b99c250e6e62a5d973cb93a044eebb2baf52/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8040,8 +8040,8 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4474711,
-      "sha256": "e0018df2a7fd35b5c135017d76bc4c3f89932ec69d374347bd448c5314003084",
+      "size": 4474691,
+      "sha256": "232b0e35bf4635713b43dda254979edfe76c7310426fe92195e8d2620d2ceda8",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-shared-v64.zip"
       ]
@@ -8050,8 +8050,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 420517,
-      "sha256": "818018c663936807914e9426cfa8d0ca16ad170ce6a7c39ee2d963afd6881169",
+      "size": 420525,
+      "sha256": "9e04cb428374c66bd8b320a67fb064f71649af08a5ba24faa301dcde317f5e43",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
