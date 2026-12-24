@@ -4,7 +4,7 @@
   "name": "Prominence II: RPG [MC 26.4 Fabric]",
   "wave": "V64",
   "version": "26.4-v64",
-  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (661 client mods / 564 server mods, bilingual VI/EN quests, multi-device optimizations).",
+  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (672 client mods / 575 server mods, bilingual VI/EN quests, multi-device optimizations).",
   "minecraft_version": "26.4",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -625,6 +625,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/AutochefsDelight-mc26.1-Fabric-26.1.1.jar",
+      "side": "both",
+      "size": 24531,
+      "sha256": "ad0860c10f72f87bf51b03b20c0e596adb0ca285c0df45ac925d53e01fa2df20",
+      "sha1": "2717fb1a75c2aed828182168a9da37d4a1025463",
+      "sha512": "b8aa86e3ab7be74161c1b996fc790c1a858c94b15372cd1b0c3ea2aa9d98e5dc669ed310135a45a2cbd6f0d0cc648809c294724ef87d60907e7fa13f073227bd",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-autochefsdelight-mc26-1-fabric-26-1-1-ad0860c1.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/autotag-fabric-2.0.2+26.3.jar",
       "side": "both",
       "size": 41640,
@@ -1077,6 +1089,18 @@
       "sha512": "e20359ecc3a940579d78d20dc2c5e7a0fa6df98a56264955bb55fe62344b45a6ccbea1e074cd24d33541184f834bf2ee52543f3c308a8bfb2a4905d354298479",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-bpmelodies-fabric-1-0-2-26-3-77e4cf2b.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/BrewinAndChewin-Fly-4.5.5-fly+26.3.jar",
+      "side": "both",
+      "size": 1176170,
+      "sha256": "17b1d6303dc01e9a842e1d5cf3c1edba4a2d10999fec7341bb965972869b981f",
+      "sha1": "04475b686c523880a35e3a477e8e2d9070c57bf2",
+      "sha512": "a5e7549408b5954ef317749cbc6af75c8219c593a86caf200dfc106af3de66e64b68cf5d706b3ae5d80e44ff8500c0363de31d2297d60d7a4ae15365c9d91f3e",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-brewinandchewin-fly-4-5-5-fly-26-3-17b1d630.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1573,6 +1597,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/cratedelight-26.12.22-26.3-fabric.jar",
+      "side": "both",
+      "size": 188933,
+      "sha256": "4955133291e932e6b4ff7a3729ac019b98fe7f5922117813e6faf879f05b2bb1",
+      "sha1": "129b5430611d0f57b3fa80946952ada2d26d1cd2",
+      "sha512": "7a8c1ca8afadfcaf5f6bb9c0c97c11b3a2c4fee33653b1fb3299cc42824b14e8a8cb2748eedeb8d1fe9aaee7e973a080f6b1d843cb2c5ae8d3587efa65c57af0",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-cratedelight-26-12-22-26-3-fabric-49551332.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/create-fly-26.3-6.0.9-3.jar",
       "side": "both",
       "size": 21297025,
@@ -1665,6 +1701,18 @@
       "sha512": "9529e054f46408eaf66c3afc9bb0e2da9672a7c4d9c3c2e1a968c4b7b5cbd103cb86466e0c4ef133c6b10ecc8a7c40adb968348e89ba210da7d368584d0d9980",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-critical_strike-fabric-1-0-6-26-3-5ead89c6.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/culturaldelights-26.4-rc-2-0.19.8.5-refabricated.jar",
+      "side": "both",
+      "size": 1501527,
+      "sha256": "c0cbc011617b233fe9ea6abae7c7683fdd86096862701d728fc2a0252dc49224",
+      "sha1": "74f261ee9f38d73b08a939555af5d3ea1e51e0d5",
+      "sha512": "d8e89956ec18c8174fa647ca7fa8d2dd7282d54a7fa3d7064e54d02662339591fecedbf70e307b43b41854e879fe2edcdb2158f0081531ebde5c47b7821db54a",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-culturaldelights-26-4-rc-2-0-19-8-5-refa-c0cbc011.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1849,6 +1897,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/delightlib-26.12.22-26.2-fabric.jar",
+      "side": "both",
+      "size": 59618,
+      "sha256": "416a468a4fe444ad5dc8c90520cd5b3b80ef791fa00c8dca10581c6be28916fb",
+      "sha1": "2059b5fe73abc92ed5aa7ff2c5136bbdd2f30549",
+      "sha512": "6832a0d83e5c51eee14ed89d33bc5eb120e9e3914aa283c0ca4cb76d6737b43a5739a3e15d8ab8ea40984267ff375a81606697b4d1704cfceae82c955ae2e6d6",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-delightlib-26-12-22-26-2-fabric-416a468a.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/derelict-fabric-2.1.0+26.3.jar",
       "side": "both",
       "size": 1719339,
@@ -1917,6 +1977,18 @@
       "sha512": "9af2373f9f1cb0a9f0f58a023b6636d9cb65e3c9970dc4f55e73e0025a326a14ba70a30bf4af757e8a21aad426a4fc3e8c358dd3c696cd043e2137121afa47e2",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-disenchanting_table-fabric-26-3-6-0-2-c6e87802.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/display-delight-1.8.5-mc26.3.jar",
+      "side": "both",
+      "size": 1388172,
+      "sha256": "9b509fca8c630e0e93fdb391eff1c0c1c5c0a9df7024a9e2b1239b542dec53e4",
+      "sha1": "b2f8c56f1491f701f28e658f5715690cfa2ea5af",
+      "sha512": "1c0b7d0ef0ed26461559911f2c90362742fd9080c16d34661ca5b212cd50ad2ccb0fa48af66d77995ff0ae699e95a637ef7eba507c77ceda39be9e979dd377c3",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-display-delight-1-8-5-mc26-3-9b509fca.jar"
       ],
       "preserve_if_exists": false
     },
@@ -2259,12 +2331,12 @@
     {
       "path": "mods/Ecologics-NeoFab-26.4-2.8.1.jar",
       "side": "both",
-      "size": 2235628,
-      "sha256": "bb79535798d87f2dbac4f9219a53643f2d9cb8a42bb62e923f7ff5e4d2fd3277",
-      "sha1": "e08ec0eed47f386aa713a5beb81fdf47d9d2defe",
-      "sha512": "caf2d4558bb263b4136d0621e18fde46b5ebc42e29c36507ce446c351f0cdb14215ac01435ea7a267161a30ab593edbde6f8ae5bae0cdffe25aa1c1bc4b3d323",
+      "size": 2208748,
+      "sha256": "dfe694173d59796557e3bddf8f41fd3298e6d70e8d8c3dca97476778852f4f84",
+      "sha1": "c2a096e9c38f8e98ab68be32e707efc7b81c0ee9",
+      "sha512": "fa3a5cdb2b5c8ea4e64696cdaf46749bc85545c0c5535c57b77f6ac3179d800020aea468d77849015f558b13d01c1bc096c7ec9b39d6909832e520fca234a7aa",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ecologics-neofab-26-4-2-8-1-bb795357.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ecologics-neofab-26-4-2-8-1-dfe69417.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4753,6 +4825,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/moredelight-26.09.16-26.3-fabric.jar",
+      "side": "both",
+      "size": 134523,
+      "sha256": "3624702ab6f8722aedbbb423b973e31567b73a0a1368c113e6a31ad61dab6098",
+      "sha1": "8185bac56cf77d00292034a51af5f9c0eec3be61",
+      "sha512": "3c8713b607117f1f42a1f2ea2ce2ef8e98e99f14a30be5f2d18e25d7d2b0e2276373dcad8acf24469df70fa2f8bd64dcb506dd09812e181df0c74819b68eef99",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-moredelight-26-09-16-26-3-fabric-3624702a.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/MoreFishingRodVariants-1.1.5+26.1(2)-Fabric.jar",
       "side": "both",
       "size": 130474,
@@ -4869,6 +4953,18 @@
       "sha512": "3a2025bfc8e08052bdc546954e99383de628b0e9f215c1fe99b4c9fe3aa02117d6d778ef880b65b09ebcba3b5f8118f14f7286bc6b46a3887de8ab482b1f637b",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mutantmonsters-v26-3-1-mc26-3-x-fabric-93c3180b.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mynethersdelight-3.3.0-1.10.4-fabric+26.4.jar",
+      "side": "both",
+      "size": 1259606,
+      "sha256": "5e9eb0bb947862ee0468c467770c901f0cda537a7d2dd41c121777438b1d74e7",
+      "sha1": "4418bae41972b0bbcb1809f536adb1953df540ec",
+      "sha512": "19c15ed0773cc0078743f1c6f2db78824b82a78ab065776412810040053e6073a160e05dd2cb9ec4bfd5d6579b42aeec7fb5814b5a7004d4d2d2d4cda57eeb22",
+      "urls": [
+        "https://cdn.modrinth.com/data/uIOfYdnw/versions/EUs7afQN/mynethersdelight-3.3.0-1.10.4-fabric%2B26.4.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5109,6 +5205,18 @@
       "sha512": "bebcf715b7330c8609322f99bce8e4bbe7e084559ce3c26ac55d795009d4f24e723ff5c8071387f5a8f3fd73a847952ecba718ab866934c88ddf7f0f8f438b79",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-obscure_api-fabric-16-26-3-66bba93c.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/oceansdelight-expanded-1.0.5+fabric.26.4.jar",
+      "side": "both",
+      "size": 124206,
+      "sha256": "f6f5d36b7b977b4e70cfc7498b046e3ab707dca1854a7477c0d98e19b5bbdbbd",
+      "sha1": "4b9f9b82ac9d31a431fe6b9c527616d279350130",
+      "sha512": "7069ec3d08395aba657a1bb387f52e098d92e0aab2e9999c370a245e90eb965e385f0313dc3c28211ecdf5ddb3b064c2f794f2d268382da45bb7ac66bfe3f1cd",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-oceansdelight-expanded-1-0-5-fabric-26-4-f6f5d36b.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5384,7 +5492,7 @@
       "sha1": "ec0fc086249b393d66c0cebbf37f485cca952363",
       "sha512": "1e3d2e5bed584d45c00165c6ec3d92e5f88095f51b420c33fa22dca9d3f8f8e03cd63946c2bd514e5ee37a05986b346a157cd3ff3ea12eddc013f4cb88968c44",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ping-wheel-1-12-1-fabric-26-4-be81df38.jar"
+        "https://cdn.modrinth.com/data/QQXAdCzh/versions/wUufFQM9/Ping-Wheel-1.12.1-fabric-26.4.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6009,6 +6117,18 @@
       "sha512": "658b5f9b449d4e8aa2436efd0bd3c0d50f1c88685d5a521160a754649f339de5ad6607040fcb38ffa63fcf04c7ff1b8bf2d83c069215c828f2378a8c949594ff",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-runtimetrims-fabric-1-0-6-26-3-7b03e28d.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/rusticdelight-fabric-26.3-1.7.0.jar",
+      "side": "both",
+      "size": 1017378,
+      "sha256": "43930a153f1ce712e11b9786626a2c48c3f3d5a21285a56ae0fc170e2d288793",
+      "sha1": "82398c8006f6d32c8943e7dbd37ccaad32291303",
+      "sha512": "e37565693cd1efcb539e3990c1733daae8094698eb2a2971db239c7e7826379de99139bb1f237a37dfd9d2fa12d6259cbcac4bad59aac0b276d0188c3e62169e",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-rusticdelight-fabric-26-3-1-7-0-43930a15.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7225,6 +7345,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/ubesdelight-fabric-26.4-0.4.16.jar",
+      "side": "both",
+      "size": 996071,
+      "sha256": "790008825661fe02255f5b29f2ac8e7e13e850decce036b3881af5222f50952b",
+      "sha1": "2db35806cf6c219b523bab6a2d891e842b8b68dc",
+      "sha512": "099fd19690100f565cca37371112675de5ea2d8cb0959e97f96428c0618bb6c4b7e3a8389c553acb57ad355325c04f5807e19b2d8817893eb800f96936a4a740",
+      "urls": [
+        "https://cdn.modrinth.com/data/PYjpoAys/versions/q4TEbidW/ubesdelight-fabric-26.4-0.4.16.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/UndeadNights-3.0.0-Fabric-mc26.4.jar",
       "side": "both",
       "size": 1435964,
@@ -7951,7 +8083,7 @@
       "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
       "sha1": "08c4b817d71284458da41b705d40e5045170223b",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7962,7 +8094,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -7973,7 +8105,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -7984,7 +8116,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
