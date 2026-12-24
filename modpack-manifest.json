@@ -4,7 +4,7 @@
   "name": "Prominence II: RPG [MC 26.4 Fabric]",
   "wave": "V64",
   "version": "26.4-v64",
-  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (684 client mods / 587 server mods, bilingual VI/EN quests, multi-device optimizations).",
+  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (707 client mods / 610 server mods, bilingual VI/EN quests, multi-device optimizations).",
   "minecraft_version": "26.4",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -740,7 +740,7 @@
       "sha1": "5e7e1cfa815f65a93c9eedbd05e31759cd91ec32",
       "sha512": "7a816c405900c4bd6b705769f93c7da521b2d46d436cdffdbe08337bd10fc78a794112f59a97e477b047db2b4ea4f5cd9f178953ef3531862adf1c6e684f86e1",
       "urls": [
-        "https://cdn.modrinth.com/data/BgNRHReB/versions/YF6e12bB/bclib-26.401.3-fabric.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-bclib-26-401-3-fabric-3d870ef9.jar"
       ],
       "preserve_if_exists": false
     },
@@ -2413,6 +2413,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/easyshulkerboxes-v26.4.2-mc26.4.x+fabric.jar",
+      "side": "both",
+      "size": 700813,
+      "sha256": "099d156605dd7655d4cafa32ee285e0da4d7f43e6f2147407d2b1d99debe8c90",
+      "sha1": "46605100d170eeab91a12b433f49153c5db026bc",
+      "sha512": "690b3b677c90575c362b2d6a4a20306e8e6f1d3a6e3b65acea8efe808a39301134c3d9c147335e47c2dc08d38af325b5c988aa67bd8d3062cfebfbfa0fea590b",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-easyshulkerboxes-v26-4-2-mc26-4-x-fabric-099d1566.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/eating-animation-1.9.73+26.3.jar",
       "side": "client",
       "size": 1080064,
@@ -2605,6 +2617,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/enchantinginfuser-v26.4.1-mc26.4.x+fabric.jar",
+      "side": "both",
+      "size": 190630,
+      "sha256": "19aba1ae9a26191b901d206019705a6799e387c635fff33947ed5644dbe28e7c",
+      "sha1": "3de36f5efe00451d8bec6e5b4c44e864ddd2d404",
+      "sha512": "1e41f54bd47322d610e621d2b2fc61dad22a74ea865d9843de41a9d836354048cf91dcb52e7a16aa6c947cda13b32a2aa42e4e141c1c80b9d89b7c3f2474627a",
+      "urls": [
+        "https://cdn.modrinth.com/data/ePv85y52/versions/OntSke7s/enchantinginfuser-v26.4.1-mc26.4.x%2Bfabric.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
       "side": "client",
       "size": 79870,
@@ -2697,6 +2721,18 @@
       "sha512": "0f185f375943fe51c772c47e39830195155c1f5bba87c77325552db5cc79a6098ca888898cf470415606115218259ac9509491f5d3b63abdc632bf5d9218f9fd",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-energizedpower-3-0-13-26-4-x-fabric-aefa68bc.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/entangled-1.4.0-fabric-mc26.4.jar",
+      "side": "both",
+      "size": 129857,
+      "sha256": "2154081c1818a6d43a16d4df756440d4885156c06da66dbba24e79fd2c288bcc",
+      "sha1": "b627891a5ab8bf1561c6c3c8981a76373439133e",
+      "sha512": "46652439e4f37abff7d8cb43783ecd3336e47742298e4602abe17048dd0a1ab9d092cd8e8a7206c0fa0bc21c0fc7d1125b71296d1a9362b1c64ef03a87dccb56",
+      "urls": [
+        "https://cdn.modrinth.com/data/rylMOguI/versions/JHEihDCb/entangled-1.4.0-fabric-mc26.4.jar"
       ],
       "preserve_if_exists": false
     },
@@ -3483,12 +3519,12 @@
     {
       "path": "mods/graveyard-FABRIC-4.0.0+mc26.3.jar",
       "side": "both",
-      "size": 11141076,
-      "sha256": "82111636e4fb4b86dfcc6f6e04c51f69fa4bd0f8f8eef6f24b7c575775cd6df5",
-      "sha1": "649f7577f48856b9df93ad1f6de6e6de3ab0f528",
-      "sha512": "5d8833386cb603064565340292f131d50196a59cdba34a35d1e32128859244c787d2b557159e45ed8b8fcb58ee78c1814024f69b88498f991ee59c23c0d96b3f",
+      "size": 11141077,
+      "sha256": "2931af5d09d10d82ff5d18af2a32b81ccef5e572899a36d463972ffcab5d17bf",
+      "sha1": "9d130cb25b80dae109c8c1d0ebc8b22718de6716",
+      "sha512": "59eab4d6092f5c1f407fb5d61952119128f1c676c44849200c2dd71ed309fc699550e4d11ea68ee13551cb37470aa2214780b45a585ea28c210b7e9c3932b2c0",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-graveyard-fabric-4-0-0-mc26-3-82111636.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-graveyard-fabric-4-0-0-mc26-3-2931af5d.jar"
       ],
       "preserve_if_exists": false
     },
@@ -3585,6 +3621,18 @@
       "sha512": "583ad5d6a0f883d27c1bd833495b289a229a268bc6f47fc6174f5875f02fda6bb7e14d2d8f0d3d83e697d5a65503d120aeb0a03cf774fbea0ceceac10ef32be4",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-hopobetterruinedportals--26-4--1-5-3-575ae58f.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/HopoBetterUnderwaterRuins-[26.4]-1.2.10.jar",
+      "side": "both",
+      "size": 719343,
+      "sha256": "ef7fa9e3d616b341d0df60aa0427d96591017616cd5d35f293c836097ca78974",
+      "sha1": "8882a22c2cfb7c6261d1b8b88e1bb4d847675427",
+      "sha512": "fb861a2da53784487df6abaa435bff88ff5478e4571cdcfa0af689ddaea1a725c662427a0bb46e608dee393414df864f55d40cf8da7c92aabb1bf1ca37b12ae2",
+      "urls": [
+        "https://cdn.modrinth.com/data/BuWCQzqf/versions/5VOh2OW7/HopoBetterUnderwaterRuins-%5B26.4%5D-1.2.10.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4597,6 +4645,54 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/mcw-bridges-3.1.2-mc26.3fabric.jar",
+      "side": "both",
+      "size": 700112,
+      "sha256": "7f049a2a1927e0538ef8c5896dbf4ea51ff93e0aa3fe991c76f57589020fadb4",
+      "sha1": "89fc2fe1011d23103629fdcc77e8b6f8ea410c29",
+      "sha512": "bb5434204b54a3949ad7ec1f4923ad19bd1db271d5450b99bb11777430d3f8b49a335eef0d268daaf094afe7342bdb0f331b680d47af4b299573bd2bfbfd5141",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-bridges-3-1-2-mc26-3fabric-7f049a2a.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-doors-1.1.5-mc26.3fabric.jar",
+      "side": "both",
+      "size": 1548556,
+      "sha256": "32f3afb898e3ed197da8b6b682a64fc93845634fdbe24cdbdec033216c44a68e",
+      "sha1": "981350c662e2f63be12db63971cc7b111638f410",
+      "sha512": "75390ea86998c3bfc6c7467c7d9bf80e8d1632545e50f9c852fb56182b4f2e71cedef3c4d295d2f373619fd76c6e0d9e2efe3649afbcc08b9aa7d5307ff8f176",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-doors-1-1-5-mc26-3fabric-32f3afb8.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-fences-1.2.1-mc26.3fabric.jar",
+      "side": "both",
+      "size": 688466,
+      "sha256": "4e772700511048624c261f90417beccd0ea6a2e108ae9de3e84aec5908e776eb",
+      "sha1": "2903fd7b9b47d5cd54c334473139745050dece0e",
+      "sha512": "8267b367d8a3eef34e3ab26911f83b6e6cb6b31617bbc0029c3d95a35cce04e80d15a4ab0ef845b1c00cf56e8e5a0984531b97cd4a815248a5c515c5f430fb4a",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-fences-1-2-1-mc26-3fabric-4e772700.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-furniture-3.4.2-mc26.3fabric.jar",
+      "side": "both",
+      "size": 2441009,
+      "sha256": "a57c5d262fe78c6f3a75ad90344f5b37a8c16e406e1df90cf9bfa0a9a652f203",
+      "sha1": "07fbd8e7903e4066dc2b9edab725b4039078e84e",
+      "sha512": "47e44632d83295d88034320e3386f038c78fd2599e322495add905cdd40a10293f436d046cea35b0990bd4817c988a876a3a25823054671386cb31a96d9ba165",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-furniture-3-4-2-mc26-3fabric-a57c5d26.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/mcw-holidays-1.1.3-mc26.3fabric.jar",
       "side": "both",
       "size": 987608,
@@ -4605,6 +4701,90 @@
       "sha512": "4bb9a41f98b95f1913350a232e02c157656935e27a6c117db606d956e47f26dc837184e7804e85ae0b1cab9e068442d082f7fb67f8f003e6d48f8ec0536c7ea1",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-holidays-1-1-3-mc26-3fabric-b84e91c9.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-lights-1.1.5-mc26.3fabric.jar",
+      "side": "both",
+      "size": 524075,
+      "sha256": "b0e56f88b831aa6f890848e71ac5e4280ed2d73f19314fbf13b6d4838c50894e",
+      "sha1": "5ac6335c6d336e29ab1443745976d1f405cb2546",
+      "sha512": "947f5daf01fdbad970cd8f2c36826f681415b5b62c7f012aac62768774b8fc44159c5f42512b794d7ec9a0498cd2324d499a59961e2c271d1414440b6767a6bb",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-lights-1-1-5-mc26-3fabric-b0e56f88.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-paintings-1.1.0-mc26.3fabric.jar",
+      "side": "both",
+      "size": 180600,
+      "sha256": "b3a4fc41baa9beff3b56cc64e034a121fa307aba1ce625c43f26b94359540656",
+      "sha1": "b9d7f099b282d4571aa1c5cf8785d8df646843a4",
+      "sha512": "f7bf6825ff21093664e18748d0fdabc67c1907b51853c3d61b255777a4cc660f90c126dbf92be5571071c4864e691ccd35563a294dd68ef00dc4c7964ae799ef",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-paintings-1-1-0-mc26-3fabric-b3a4fc41.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-paths-1.1.1-mc26.3fabric.jar",
+      "side": "both",
+      "size": 771292,
+      "sha256": "57177e7b236ee80c0ae213a91d3ee90c05f55bd6079f8677800b84be1732b189",
+      "sha1": "629df5bad47fbf7bbae54c6d1cb7ab4c5a7df0f3",
+      "sha512": "50eabefb235703d09fe77b03189fb47f492fc554a9018a372c2993444d7fa7781a3cf346c231166fe1c8566e80bfec6a6c558684e34bf5f9ae0ccbbb5b72879d",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-paths-1-1-1-mc26-3fabric-57177e7b.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-roofs-2.3.3-mc26.3fabric.jar",
+      "side": "both",
+      "size": 1877719,
+      "sha256": "460d0c02d3081d137606770c42c315098400fca81cefd3c2b295b4f3dc5614b6",
+      "sha1": "73d68e7df628b98a16f00be0d4b28616bf83e733",
+      "sha512": "172c6ebbe307d0c93ef6ab65951c0cd2dc4df201c18a65ffb48abae11582ec785958208abddf8411f7bedf3e8853a7abd23da3c944aa060a7ae0dfcdc0dae7f3",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-roofs-2-3-3-mc26-3fabric-460d0c02.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-stairs-1.0.2-mc26.3fabric.jar",
+      "side": "both",
+      "size": 550674,
+      "sha256": "375fdf883f5cc96e3582c8d7c2785a30b79f1bdd4bf01e821d9a2035178fbbd5",
+      "sha1": "ad124cdb3d6acf083834795b7a4053f4c7516eea",
+      "sha512": "896b6a521969a4d359013da9dc1f9f5b17324eb033843d9ef60097f1e3c0bac5d307d5ad7dd457b0ebbf03de6a825f51b31418b2127c4acf947db6dc8eafbe50",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-stairs-1-0-2-mc26-3fabric-375fdf88.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-trapdoors-1.1.5-mc26.3fabric.jar",
+      "side": "both",
+      "size": 687313,
+      "sha256": "751affecf38e6685b9a13c28e8ff202e1213261877841d5cc0b87547b442c21d",
+      "sha1": "77392c880068781ff2bb5ee2a5a7edc7cf7d0e7d",
+      "sha512": "e7a790bc00b0a65552c56bb6e7d068b0287149ec026185b38ec17e66d3496a5ebaff6bd21f288e748680eafdfcf591ee1796c3dd15d87f9eb883f550ff9b7500",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-trapdoors-1-1-5-mc26-3fabric-751affec.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/mcw-windows-2.4.3-mc26.3fabric.jar",
+      "side": "both",
+      "size": 1386524,
+      "sha256": "1c19be8d6b13fb0037b702c1da96ebd65ff733c73f60c72d6a5195abb95b571e",
+      "sha1": "4ed6acecb48fd6baaff9cd1c6a6d70948f213e6b",
+      "sha512": "3cfcfb443de2867da368b1c19f1078c075051e306bfb07b2a762f444027fc61f34f1ee1536192e5dca4ba1347eb6dda71584b640b7dcb97329d28f3d6d334ed6",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mcw-windows-2-4-3-mc26-3fabric-1c19be8d.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4861,6 +5041,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/MoogsBountifulStructures-universal-1.21-1.1.0.jar",
+      "side": "both",
+      "size": 840803,
+      "sha256": "6c67a6c4c90ded3f3a2fe9adb239bd3b7edd38d7f5cf73a14ee6e42450f79132",
+      "sha1": "f3338e5909e9023ea184b4e2520efd6baf7e59ae",
+      "sha512": "84ba142c5e59f7f5769c042cde3aa16552208198d81920b775015bf62f98c49f8d29248b3e0b776d75dc55ccd019deab2a23c1ca490f1fa7728d6fb27566556e",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-moogsbountifulstructures-universal-1-21-6c67a6c4.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/MoogsEndStructures-universal-1.21-2.2.1.jar",
       "side": "both",
       "size": 3362389,
@@ -4873,6 +5065,30 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/MoogsGlowUp-fabric-26.4-2.3.2.jar",
+      "side": "both",
+      "size": 302095,
+      "sha256": "da301a5def53e99440bf5b3b0b9ae8d1cdeb91475f15792f5d2dc15dd53e361e",
+      "sha1": "50980d3f63fb375149af3635951174a062130efd",
+      "sha512": "1a4b9ed20f428d148ebd505479ed839ce9abe101affb3b96897e9484536a624a1565e1fce4be05737d77c270b4bfc18be60c5355aea7a28c8839e21f6055c5f6",
+      "urls": [
+        "https://cdn.modrinth.com/data/iLlwyhcZ/versions/N4S0GJag/MoogsGlowUp-fabric-26.4-2.3.2.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/MoogsMissingVillages-universal-1.21-2.3.1.jar",
+      "side": "both",
+      "size": 722901,
+      "sha256": "ddf0c3bb3638fa34c807d984887115e0ae68298ecf83f5413f8da9ff35dc5da4",
+      "sha1": "8dd9a8b66fadd4f35ffb1557b846233be302e21b",
+      "sha512": "040a96f456e01426d3fb5bd98487717f366599b8ec825faede3b26f8d85f8bc3636b73bd8c4817bbb923456e22532b06cfc3cb2bf3b2adc61c1bc1418e5da0d6",
+      "urls": [
+        "https://cdn.modrinth.com/data/spZb29SD/versions/76of4rYI/MoogsMissingVillages-universal-1.21-2.3.1.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/MoogsNetherStructures-universal-1.21-3.1.1.jar",
       "side": "both",
       "size": 3915755,
@@ -4881,6 +5097,30 @@
       "sha512": "25dc2865082c840e708ff6d7a707d7cc4d13d4c1237885799f5f4498ed16d86aaf214ad356a79bd1005612dee0fac291c5ee308f57c718a61f577ad45fe1ca8c",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-moogsnetherstructures-universal-1-21-3-1-0678acc7.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/MoogsOceanStructures-universal-1.21-1.2.1.jar",
+      "side": "both",
+      "size": 1791725,
+      "sha256": "4de4a693bbad5d9dabbd87978944f35303147a6bd989eab5f6e9c1c0046fbf24",
+      "sha1": "d2630900d95e8b5b09d3147afd49947ee476351d",
+      "sha512": "79cd3b7ff4fa4cd1965126b496ec361ff651ae2e1c56cafe951f26448d037e68342ebbde1fbde801ee4edadd095a8aa925c055daac55091a3a08b12896ba441a",
+      "urls": [
+        "https://cdn.modrinth.com/data/ZKBkklMv/versions/9VKzGoRD/MoogsOceanStructures-universal-1.21-1.2.1.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/MoogsSoaringStructures-universal-1.21-2.3.1.jar",
+      "side": "both",
+      "size": 5073317,
+      "sha256": "98697c180fcccd1905a350a12c7fd63350eca254e5f7c996422ae0613313a45b",
+      "sha1": "4f36782548d2337466e42c7bce33d220206eccb6",
+      "sha512": "8515e51185364fe7c0a4bb8de377befe492a3c3f46b6865a1282f7015586018ebb1862ba9a2df2432fa802cb935862d81008ec60d693a92849a39fc85551aa64",
+      "urls": [
+        "https://cdn.modrinth.com/data/RJCLIx7k/versions/VQMcnp1s/MoogsSoaringStructures-universal-1.21-2.3.1.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5869,14 +6109,14 @@
       "preserve_if_exists": false
     },
     {
-      "path": "mods/puzzleslib-v26.4.2-mc26.4.x+fabric.jar",
+      "path": "mods/puzzleslib-v26.4.6-mc26.4.x+fabric.jar",
       "side": "both",
-      "size": 1078014,
-      "sha256": "eccee44e0620f0c932cdc24b0675b4fe20040edd72813c8f9576129c923b66dd",
-      "sha1": "168b72b4f93a22240645f7a4a9f30cb4fb9564d9",
-      "sha512": "cfdd375939ef7eb87bfbc75d7979cead58a4947f298cf0c9af0bc639a81642b2ac0c589052167ccc006779e9d4c0efe8ccf300aae574e36eded5fb59c94cc50c",
+      "size": 1080764,
+      "sha256": "f413c7c000876c49641062a609848887d1bd18b665386bc611a2fb59584dde9a",
+      "sha1": "6786835fcffdc694ad0f37f74c823aa80c93061c",
+      "sha512": "b63d18b71168508b8fc9f1113230ad99a37bf456e6f0699a476582d6b398412198dfe967c44a37cb844146501b55e1714c94bbe1f28baea4343be0e181d3c42a",
       "urls": [
-        "https://cdn.modrinth.com/data/QAGBst4M/versions/EcSbrLRh/puzzleslib-v26.4.2-mc26.4.x%2Bfabric.jar"
+        "https://cdn.modrinth.com/data/QAGBst4M/versions/l7g01Nk8/puzzleslib-v26.4.6-mc26.4.x%2Bfabric.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6949,6 +7189,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/strawstatues-v26.4.1-mc26.4.x+fabric.jar",
+      "side": "both",
+      "size": 430003,
+      "sha256": "cf611e9786afa521cec2d27cf964bd2c5523bec19796d16259b04951f57db688",
+      "sha1": "b189293b6ec35e5294ca2f42baffec7bd9a84eac",
+      "sha512": "37af08fd8c17d47f07550e803fb46bf75e827a90bbbac3f875f9292435711c595c04e02cf77cf4a0a5770b8e71c143448daf8a86812adad930eefaadfb5c4208",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-strawstatues-v26-4-1-mc26-4-x-fabric-cf611e97.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/Structory_26.3_v1.3.18+26.3.jar",
       "side": "both",
       "size": 1236383,
@@ -7053,6 +7305,18 @@
       "sha512": "724a7c5a440afdad85ff0fa9270163a37c1f26dd8ffd45271872eea4fee952844c74468e4449fa6573659b3ee3f574991f7e50bf62ffb33ab3f475bf9f1e2e1a",
       "urls": [
         "https://cdn.modrinth.com/data/LN9BxssP/versions/bCBKAUV3/supermartijn642configlib-1.1.8-fabric-mc26.4.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.29-fabric-mc26.4.jar",
+      "side": "both",
+      "size": 720015,
+      "sha256": "717c173168143efffe04158b9f259dd58a0cb7c195725c4fbf319ac58e95e1d7",
+      "sha1": "ff6b84c9ff49461213d068026ffe9e3552be1e75",
+      "sha512": "054fcd0f318308b89071caade755322b614d447b8c79867cd238aa261e02c2f011f21e0371eae87b536a7b3154372adafdee589be558bbda60b1c72f1131e222",
+      "urls": [
+        "https://cdn.modrinth.com/data/rOUBggPv/versions/Jts2cEcy/supermartijn642corelib-1.1.29-fabric-mc26.4.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7173,6 +7437,18 @@
       "sha512": "b8b107322cf6129daa4f4a1535f94cd1185175170a8fa86b605f138b93e085381e17bee273e59c00651bf6ba6ce3147af799af7efeadf314685cea24b3443eb0",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-terralith_26-3_v2-6-5-26-3-b405b71d.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/tesseract-1.0.41-fabric-mc26.4.jar",
+      "side": "both",
+      "size": 1234063,
+      "sha256": "e5c1268c03a6de3ac12d5e09558db98ea49efbe8c5f279de814da8b839a685c6",
+      "sha1": "8cdf1cc9a1319834f8b543a25cb3b7e923dff4f0",
+      "sha512": "4eac4de23fe64a964d71d41a87e0e279c1a1a7e15eea4952a2ae35e9a5079673c1dc162f2aff2c853cf8cef5c5b8d3c4958d181e496ae683f6d7c593d9de50a5",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-tesseract-1-0-41-fabric-mc26-4-e5c1268c.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8223,11 +8499,11 @@
     {
       "path": "options.txt",
       "side": "client",
-      "size": 24724,
-      "sha256": "d5fcb984460b61c18a3a153bee8ca8dbe9d5bd7a5da59fb1c97bc17f10100548",
-      "sha1": "b36d5ea5709713468579d396fc530e358d5c98f7",
+      "size": 24995,
+      "sha256": "88a5d46af684690bc0925e001fa4e7e6db98172c2e9267f94a64af8a55bc2e0f",
+      "sha1": "89aa35cd34b9fd2b29be30ee741b37c6d57158e5",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cffd2a6799bc00c116ba29a451628e97d47b6ca/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8238,7 +8514,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cffd2a6799bc00c116ba29a451628e97d47b6ca/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8249,7 +8525,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cffd2a6799bc00c116ba29a451628e97d47b6ca/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8260,7 +8536,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/2cffd2a6799bc00c116ba29a451628e97d47b6ca/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
