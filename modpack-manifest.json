@@ -5384,7 +5384,7 @@
       "sha1": "ec0fc086249b393d66c0cebbf37f485cca952363",
       "sha512": "1e3d2e5bed584d45c00165c6ec3d92e5f88095f51b420c33fa22dca9d3f8f8e03cd63946c2bd514e5ee37a05986b346a157cd3ff3ea12eddc013f4cb88968c44",
       "urls": [
-        "https://cdn.modrinth.com/data/QQXAdCzh/versions/wUufFQM9/Ping-Wheel-1.12.1-fabric-26.4.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-ping-wheel-1-12-1-fabric-26-4-be81df38.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6999,12 +6999,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 325724,
-      "sha256": "4ef8658760e15e59e3f5b0c254e8c60a470d86799b495b0242fbdc6373609c87",
-      "sha1": "e083b7cc88b07c55a3208933af2ad32a890ab04e",
-      "sha512": "e44d7788df9433e756864fe08c3ab6e8a72c556da666575b50427aeb1b84334f8307b7c5d40a74a0080575c5f47b864f8cc76c6274a3f3cfba9ca691e8cc3d4d",
+      "size": 326988,
+      "sha256": "a43e706ce9d19e87d800ad73cc404efb8392c7e098cdee3fc7b5803b483b80db",
+      "sha1": "886db383d1e5bcadbc0c511cd94ea3a414b404d7",
+      "sha512": "cb10e9f33fcc1876a56d0b6e06537178f31941f7e5996d1cbb6b4f538459564a538cf25894b490eb1dac7e8b12f59cbb4c08ce6d3d379682c3a4af516d247d97",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-4ef86587.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-a43e706c.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7951,7 +7951,7 @@
       "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
       "sha1": "08c4b817d71284458da41b705d40e5045170223b",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/06555565691dd3f7df97b66e195eb7b63e49c7e9/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -7962,7 +7962,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/06555565691dd3f7df97b66e195eb7b63e49c7e9/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -7973,7 +7973,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/06555565691dd3f7df97b66e195eb7b63e49c7e9/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -7984,7 +7984,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/06555565691dd3f7df97b66e195eb7b63e49c7e9/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/3a1bfa4b20819f712bc8bbea4021fe5e31cde913/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8015,7 +8015,7 @@
       "side": "client",
       "extract_to": "config",
       "size": 421200,
-      "sha256": "3ef32060623ccef92ce146a4b4ca09ef1b20e75e7d120a42e832c85d2ae883b0",
+      "sha256": "2a752a63da6b94a751625467f31b572dbbac2a40d63057fdf8a212d1b2d7e863",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8024,8 +8024,8 @@
       "id": "config-server-overlay",
       "side": "server",
       "extract_to": "config",
-      "size": 493076,
-      "sha256": "a12df66c76ca6e1df0cdccc605f2430af2775ca017c3f38e6f103a1a1a8ea60d",
+      "size": 493075,
+      "sha256": "171ce0557540ae28234d8d72454eb670019b7fdc1da6361b06df1e32f2cd74c0",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-server-overlay-v64.zip"
       ]
