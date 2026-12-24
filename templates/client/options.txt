@@ -543,3 +543,7 @@ key_powergrid.keyinfo.alternate_wire_placement:key.keyboard.unknown
 key_powergrid.keyinfo.place_trace:key.keyboard.unknown
 key_powergrid.keyinfo.delete_area:key.keyboard.unknown
 key_powergrid.keyinfo.pick_component:key.keyboard.unknown
+key_key.iteminteractions.scroll_contents_up:key.keyboard.unknown
+key_key.iteminteractions.scroll_contents_down:key.keyboard.unknown
+key_key.iteminteractions.scroll_contents_left:key.keyboard.unknown
+key_key.iteminteractions.scroll_contents_right:key.keyboard.unknown

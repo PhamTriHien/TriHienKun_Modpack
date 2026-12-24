@@ -8,8 +8,8 @@ Kho lưu trữ chính thức cho bộ modpack **Prominence II: RPG [MC 26.4 Fabr
 - **Minecraft**: `26.4`
 - **Mod Loader**: `Fabric 0.20.1`
 - **Java**: `25`
-- **Client Mods**: `684` mod (kèm `thk-compat-264`, cấu hình, **37 chương / 1.906 nhiệm vụ** FTB Quests song ngữ Việt/Anh, **47** Paxi datapacks, **8** Paxi resourcepacks, mặc định tiếng Việt `vi_vn`, shaderpacks tắt mặc định)
-- **Server Mods**: `587` mod (tự động lọc bỏ các mod chỉ dành cho Client)
+- **Client Mods**: `707` mod (kèm `thk-compat-264`, cấu hình, **37 chương / 1.906 nhiệm vụ** FTB Quests song ngữ Việt/Anh, **47** Paxi datapacks, **8** Paxi resourcepacks, mặc định tiếng Việt `vi_vn`, shaderpacks tắt mặc định)
+- **Server Mods**: `610` mod (tự động lọc bỏ các mod chỉ dành cho Client)
 - **Tệp manifest**: [`modpack-manifest.json`](modpack-manifest.json)
 
 ## Cách tải trong TriHienKun Laucher
