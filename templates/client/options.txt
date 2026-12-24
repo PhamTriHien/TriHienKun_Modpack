@@ -539,3 +539,7 @@ modelPart_right_pants_leg:true
 modelPart_hat:true
 debugifyTelemetry:0
 prominentDpsMeter:true
+key_powergrid.keyinfo.alternate_wire_placement:key.keyboard.unknown
+key_powergrid.keyinfo.place_trace:key.keyboard.unknown
+key_powergrid.keyinfo.delete_area:key.keyboard.unknown
+key_powergrid.keyinfo.pick_component:key.keyboard.unknown
