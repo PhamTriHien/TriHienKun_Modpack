@@ -4,7 +4,7 @@
   "name": "Prominence II: RPG [MC 26.4 Fabric]",
   "wave": "V64",
   "version": "26.4-v64",
-  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (672 client mods / 575 server mods, bilingual VI/EN quests, multi-device optimizations).",
+  "description": "Prominence II: RPG ported to Minecraft 26.4 Fabric (684 client mods / 587 server mods, bilingual VI/EN quests, multi-device optimizations).",
   "minecraft_version": "26.4",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -219,12 +219,12 @@
     {
       "path": "mods/alloyed-3.0.13+26.4-rc-2-fabric.jar",
       "side": "both",
-      "size": 837971,
-      "sha256": "0fa32ffcba1e204475031ab39141f15975da57b6ec13b569f445eefe488fb3e3",
-      "sha1": "88c1f2a38c2c0dd88b8fcdd453748be9ebf4431e",
-      "sha512": "d73a7163b60bd5715bec0c994ff63595a755952846f33f08ba626b21a888152d16104683afabbef906e826ef6e7db3c0f7e59493c72094bc9edae237936bdeb3",
+      "size": 894253,
+      "sha256": "5925dc4312c88fa527ef90c2180da5e8d632debfc1e6cddd9cc379c2888d29ae",
+      "sha1": "487dcc6f05b5e69bcf72706b3d2bfa60009a6666",
+      "sha512": "aeba88009e6f4e2fd95ccbdc89c96cfe233a9e71c0b16cd3be4554f65fd2867fa2dbc2530ef725ae9c926e6cd4704af3f659463b716cbfae5564e437a13a738e",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-alloyed-3-0-13-26-4-rc-2-fabric-0fa32ffc.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-alloyed-3-0-13-26-4-rc-2-fabric-5925dc43.jar"
       ],
       "preserve_if_exists": false
     },
@@ -769,6 +769,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/BellsAndWhistles-0.4.7.1+fly-mc26.3.jar",
+      "side": "both",
+      "size": 745898,
+      "sha256": "95c96cea24417b7a7881838773f4a9ba35a7698fa8fef95dc5b0e00066df4a12",
+      "sha1": "cd192a38f6763da63d6499f5fd257e2f0b81d808",
+      "sha512": "87307ecc575009c61582bc2e861194222ae9f54e23dbc4076eefd591898675364dfe0beaeefdc364083998beb9d48dd9f14418f4b828e5077ee2d44e1ecb5a5e",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-bellsandwhistles-0-4-7-1-fly-mc26-3-95c96cea.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/better-compatability-checker-fabric-26.4.0.0.jar",
       "side": "both",
       "size": 31036,
@@ -945,6 +957,18 @@
       "sha512": "6b2a9e6a8f810b1d354bb5579dc492ad1be1719c2aa76a5b19c8f7b36b64180013cf033c3c14e538b80483a21e57bb37da6a27f3a8de58532d8a4f6ebb80829f",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-blockrunner-v26-3-0-mc26-3-x-fabric-f479c5a7.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/BlocksAndBogies-1.0.8.4+fly-mc26.3.jar",
+      "side": "both",
+      "size": 2690565,
+      "sha256": "9514051ac3bf8135f7a1216631a3202b2b0890b5203e3aaa84efa93c85eec91d",
+      "sha1": "84673d1997e2e4fc49bc00edcb0afbc76b5bcd3e",
+      "sha512": "2071da017228d2223e17a0de72bd0f211ad31e2cc861af0083206b958b53845c0f8804e86e05d4eb625205d08ecc02fe59b84f4e6425d79cbed1afd7cf63d03b",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-blocksandbogies-1-0-8-4-fly-mc26-3-9514051a.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1633,6 +1657,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/create_connected-1.3.4+fly-mc26.3.jar",
+      "side": "both",
+      "size": 6546525,
+      "sha256": "953025706662de07c174f34c436a6a562954a6e16f5757dd861af6c87894f82b",
+      "sha1": "cc16262421567b15bdd482285a430843c2d7cde2",
+      "sha512": "6a6fac90507df986879d48dbd3ff5afe2dd415cbdcc44f2323ffe3bf809f3a49645aa8044b2746602c58926b6cff6f036f27b86267355fbefb69157f4a751f2c",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_connected-1-3-4-fly-mc26-3-95302570.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/create_questing-1.0.1+26.3.jar",
       "side": "both",
       "size": 582882,
@@ -1641,6 +1677,30 @@
       "sha512": "ac781590aecdf3b944b09407e0e8e8dc95ca2cb96fc35a88086d4fef96207d7f38675ab81f8e0232e1fb02a26dd7737df45e5ba2874a685c326dc54f58057b6f",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_questing-1-0-1-26-3-a0f60297.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/create_synthetic_pressure-1.0.2.jar",
+      "side": "both",
+      "size": 56192,
+      "sha256": "3f872b97031d3bad56533321aa0765c3127bd491d44a22fe0c09ba94834a31e8",
+      "sha1": "d3917d1bee95edd3d230f8fb033699a2c27067d2",
+      "sha512": "06f1f2c4102b42695327071ab71ec75e73c3a56c6591ca759175e3df344b1cb7938311eeb97231ddfba03fabaf6ab15efb8bc756229fa1006a312ccbcf5232da",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_synthetic_pressure-1-0-2-3f872b97.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/create_ultimate_factory-2.2.4-fabric-26.2.jar",
+      "side": "both",
+      "size": 262789,
+      "sha256": "b7085e0955c00d973827bbcb1df27d0144c6e3ed2840f7e925fff6e6c7860596",
+      "sha1": "40d75fbfd8d67d1790ee785e85051a98080a4951",
+      "sha512": "53ef032e1bbd82faaa73621d7f806fed084816fe5a481a70c20faa97650cb4d478bf3531ec009c0be38f524a9bae5591bdf2b26902ae7084f0141a1f6b5bf61b",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_ultimate_factory-2-2-4-fabric-26-b7085e09.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1657,6 +1717,42 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/CreateBitsnBobs-2.3.5.5+fly-mc26.3.jar",
+      "side": "both",
+      "size": 3735167,
+      "sha256": "2643b39f0c4bef8d9652d0e6268e4bf07f5b2ccb12a7551600a1f908c721e4ab",
+      "sha1": "bf5109d47932a689e430c3a9d51b2ca43ebe1579",
+      "sha512": "52c420445ae76ebc03a6fa504f4d863ed098c1dc266a5a9ea7e2e5c4f5c770e66f75da5a7ee49b3233a7d23c9f34b55ea9b86f9209ac3b2bfdca43ea6a5c3ef3",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-createbitsnbobs-2-3-5-5-fly-mc26-3-2643b39f.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/CreateDeco-2.1.3.4+fly-mc26.3.jar",
+      "side": "both",
+      "size": 4456006,
+      "sha256": "bcbaeb46da06aa838a8f316a3bfd28f4c786127d8f7b816a7a9ba8ae3b4d7a7b",
+      "sha1": "3310e3715126a602dd807278f6a7310713d317f9",
+      "sha512": "1bc0556e2add730064da4c233e9fdf55f41d2aefbfd0f5be39e4b3b02124e61051b624dce85a6dd9aa4d772be16b82cda47c2faa2158d74f24935692e4c6e490",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-createdeco-2-1-3-4-fly-mc26-3-bcbaeb46.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/CreateDieselGenerators-1.3.16+fly-mc26.3.jar",
+      "side": "both",
+      "size": 2843028,
+      "sha256": "267cddc82f720aaa927285bbf115e3db598bbbcdde50844caa000cfb6fdd4002",
+      "sha1": "93c9f4d78789cbe591e7fe1ddb22e6f3fc35b794",
+      "sha512": "fa5f91181247c7e8da082358575eaf03f8ea392ec926948e6d9182052d0d6433a045b8fe3fc18717de1e890cf5e98a87ac1b54e03bfb9ed106cdb2f10534d4da",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-createdieselgenerators-1-3-16-fly-mc26-3-267cddc8.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/createestrogen-2.0.0+26.3.jar",
       "side": "both",
       "size": 254174,
@@ -1665,6 +1761,18 @@
       "sha512": "973179bb847182beffffe36c770d17179ca75fef6839949b85021bb96a788756d5465b988ffe2bfe33b6b8fbdf3dff4316d0d11527484711d5ea776be5dfcc90",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-createestrogen-2-0-0-26-3-833cca23.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/createfluidburner-fabric-26.1.2-1.26.6.2.jar",
+      "side": "both",
+      "size": 31258,
+      "sha256": "975043f9e789835caaf4d500fe9637c308b113c94e3678e5cfbbddd6d57a88c3",
+      "sha1": "ad68fe1454003d2bd546b8573f3b6d1edefbc812",
+      "sha512": "702aac9c9473a6526e2f351065fc213254019138cbbdf6796ec0ca227fefa3ddc079e5cd2778cea9aebd5e829f572d4f7dbc9f41401c294c9db594e76b90d5e4",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-createfluidburner-fabric-26-1-2-1-26-6-2-975043f9.jar"
       ],
       "preserve_if_exists": false
     },
@@ -2937,6 +3045,18 @@
       "sha512": "c1fa0b9b0bdb87abd786cbcc9bf2b54f5c4df0cb1d3b64e32dc64310e42df31774ed835b0e03c4f8d41c66a18812daf6bb5b0dc78479f800962a41c8e986a598",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-fantasy-weapons-1-0-26-3-fabric-ae10306d.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/FarmersCreate-2.0.0.1+fly-mc26.3.jar",
+      "side": "both",
+      "size": 576304,
+      "sha256": "55ca94eb67fcc84dbc382539b25ff7c02c3f833a584bd94bd75bf7c9743dd35d",
+      "sha1": "e5d827eb5b3c816d63fd3679a868104e5255e532",
+      "sha512": "daadec646e279506c3332a20a63b2c005fd403f87ffe037b93bf7170bf34c0b2787a96d2d642645d795c246a7821ba035d05f43443309fc38737d731cd2640e4",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-farmerscreate-2-0-0-1-fly-mc26-3-55ca94eb.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5581,6 +5701,18 @@
       "preserve_if_exists": false
     },
     {
+      "path": "mods/PowerGrid-0.6.2.7+fly-mc26.3.jar",
+      "side": "both",
+      "size": 5093981,
+      "sha256": "c4bbe1588a299e95e12a461e028d1459db91cd91f0c5acbf3e3e9ff2b53e526b",
+      "sha1": "61477b828bdfd7aad2e159b6a0ec35be1ee7ed9c",
+      "sha512": "d57616e87f7851b30ebf30b1af5045f36c4a3588f248c2d9537624ef3125a75a2ba91023bff15879abd296b62a0d3b0b4c041d1c4915db334357866170f4f42d",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-powergrid-0-6-2-7-fly-mc26-3-c4bbe158.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
       "path": "mods/PresenceFootsteps-1.15.0+26.4.jar",
       "side": "client",
       "size": 5755387,
@@ -6760,11 +6892,11 @@
       "path": "mods/Steam_Rails-1.7.3.4+fly-mc26.3.jar",
       "side": "both",
       "size": 25675521,
-      "sha256": "6e1185a7a64bd2c44f8e2392743ef8ce8f1286ecee1e4153d38591ad90fc6725",
-      "sha1": "13842fd961717c881faa255888455ef561159734",
-      "sha512": "73ae0428f70493277ce5dd3503fc4f9928a158629f115e3c3f4a1f5c2953735c6736981fe1dcd111e58098c70494a12f0ab612278130513af3c27b673b89ec7e",
+      "sha256": "3d4f24f642d8bb6976b6e950629e99d02c09c2d62e71dbc0d0091fed0a3a663b",
+      "sha1": "5c5096879686dfd99c0bfed3cb662cfa5c95b79d",
+      "sha512": "7e619c94205d70ca16e4c1b04d74e4bffebd56efab650c744926687ec33e1b9c059a4e293c4a35732867eab9d4519795b6d8c4ea26c904d3d8b9382ee1edb36d",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-steam_rails-1-7-3-4-fly-mc26-3-6e1185a7.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-steam_rails-1-7-3-4-fly-mc26-3-3d4f24f6.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7245,6 +7377,18 @@
       "sha512": "95627e257042d573fb201717a43c2b8fabef18630255e2722852d93eb685432002980e431fef0cb9a4c349fe609f464fc1adc41e66935021a73bf9c79024aeda",
       "urls": [
         "https://cdn.modrinth.com/data/54eqfZSC/versions/qgncgHhu/totw_modded-fabric-26.4-1.2.2.jar"
+      ],
+      "preserve_if_exists": false
+    },
+    {
+      "path": "mods/Trackwright-1.3.1+fly-mc26.3.jar",
+      "side": "both",
+      "size": 797899,
+      "sha256": "1c4875633be887a7d0bc44d91a68c39058737393d14dfe43d06960304c0f85f9",
+      "sha1": "28c78e73def08d33b808a879ef37b7ea41d2f91f",
+      "sha512": "b60ae86f35c73ffd41a6e645bec4bd61f0baa8001b12c4831436fa58b343f348d8a4a9d50aed553336af54a8441ec96bca8c74601eb4fab26722ae029ad85c88",
+      "urls": [
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-trackwright-1-3-1-fly-mc26-3-1c487563.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8079,11 +8223,11 @@
     {
       "path": "options.txt",
       "side": "client",
-      "size": 24484,
-      "sha256": "f3a6893e93ed09fd1c2fc1455c4a2d9ca50852d2a5f7260d9c796828e592c3a3",
-      "sha1": "08c4b817d71284458da41b705d40e5045170223b",
+      "size": 24724,
+      "sha256": "d5fcb984460b61c18a3a153bee8ca8dbe9d5bd7a5da59fb1c97bc17f10100548",
+      "sha1": "b36d5ea5709713468579d396fc530e358d5c98f7",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8094,7 +8238,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8105,7 +8249,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8116,7 +8260,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/5db31d81dd6146178d9fa05a025f6de89d7346b3/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/25d71131efade226c426fd4586b3469e973b9563/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
