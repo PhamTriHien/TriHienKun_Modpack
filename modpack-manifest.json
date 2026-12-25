@@ -1683,12 +1683,12 @@
     {
       "path": "mods/create_connected-1.3.4+fly-mc26.3.jar",
       "side": "both",
-      "size": 6546525,
-      "sha256": "953025706662de07c174f34c436a6a562954a6e16f5757dd861af6c87894f82b",
-      "sha1": "cc16262421567b15bdd482285a430843c2d7cde2",
-      "sha512": "6a6fac90507df986879d48dbd3ff5afe2dd415cbdcc44f2323ffe3bf809f3a49645aa8044b2746602c58926b6cff6f036f27b86267355fbefb69157f4a751f2c",
+      "size": 6546744,
+      "sha256": "1c8df1f94a77abe518935a95550d8c3dad5252c754b0b4dbae294aa16f237081",
+      "sha1": "fea862da107b948bf95479abdef6ab012949cb2f",
+      "sha512": "703affec2603234c4d18cde01ce7cbaf93f46a32ad7a79c2c2ec9b1efb69858518b4575bd6d225557dbca44e623f4674580e39daf3fe0a636c06b1c50732cc94",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_connected-1-3-4-fly-mc26-3-95302570.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_connected-1-3-4-fly-mc26-3-1c8df1f9.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1839,12 +1839,12 @@
     {
       "path": "mods/culturaldelights-26.4-rc-2-0.19.8.5-refabricated.jar",
       "side": "both",
-      "size": 1501527,
-      "sha256": "c0cbc011617b233fe9ea6abae7c7683fdd86096862701d728fc2a0252dc49224",
-      "sha1": "74f261ee9f38d73b08a939555af5d3ea1e51e0d5",
-      "sha512": "d8e89956ec18c8174fa647ca7fa8d2dd7282d54a7fa3d7064e54d02662339591fecedbf70e307b43b41854e879fe2edcdb2158f0081531ebde5c47b7821db54a",
+      "size": 1502064,
+      "sha256": "327ea7273ada85b5e23a0a6837d46d59f457571174d38d29cd353d2ae4992672",
+      "sha1": "ab1fc954070a37df01190f80b9aaf954b6097945",
+      "sha512": "8de8766576441ddfb0e6489f1a1cdb6614b625d6551ad7fbc82a0d859a5b61900a4401588c7667bf1ced83b3ff66de25868cd09055ebe8c5db8b20b4dd5b89ce",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-culturaldelights-26-4-rc-2-0-19-8-5-refa-c0cbc011.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-culturaldelights-26-4-rc-2-0-19-8-5-refa-327ea727.jar"
       ],
       "preserve_if_exists": false
     },
@@ -3920,7 +3920,7 @@
       "sha1": "88a592517052b62d01dc2f166f6bdfb7671283fe",
       "sha512": "fa1cab90dc7583b63af043783f6d074c15943fe106fbebdaa400ac35d768d92fc292ba217f75528c688382dff607d5cb2fbace686951fd95ef88d913838d22b8",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-integrated_api-fabric-26-4-1-10-1-e7235d31.jar"
+        "https://cdn.modrinth.com/data/V6fKbpBN/versions/RpHR08Ov/integrated_api-fabric-26.4-1.10.1.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6548,7 +6548,7 @@
       "sha1": "e3e7acbc5265c0ea96c2b5e64aaa481d0b0c3d10",
       "sha512": "f0ccc975eba965e64b5a3aca5f3e2143c10c4e15a5411da19ace632e4223bdf6adc2171369b9d525e2cbfc7d62e175b3731c03dff191c0d5661a2ba2a3517a87",
       "urls": [
-        "https://cdn.modrinth.com/data/MFpvbNGE/versions/NNg1dur6/roguelike-dungeons-fabric-2.1.4%2Bmc26.4.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-roguelike-dungeons-fabric-2-1-4-mc26-4-2d4a6654.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8683,7 +8683,7 @@
       "sha256": "88a5d46af684690bc0925e001fa4e7e6db98172c2e9267f94a64af8a55bc2e0f",
       "sha1": "89aa35cd34b9fd2b29be30ee741b37c6d57158e5",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c62a54570fde353d68b98e0f5674586ca9571afa/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8694,7 +8694,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c62a54570fde353d68b98e0f5674586ca9571afa/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8705,7 +8705,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c62a54570fde353d68b98e0f5674586ca9571afa/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8716,7 +8716,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c62a54570fde353d68b98e0f5674586ca9571afa/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
