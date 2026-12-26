@@ -1671,12 +1671,12 @@
     {
       "path": "mods/create-new-age-1.1.7f+26.3.jar",
       "side": "both",
-      "size": 969763,
-      "sha256": "78f2fd561a46e305528db1682a746654035fcc2cde0c2c8c1d307624c9d64ae7",
-      "sha1": "454f2f86e5b69740f47478d3abc7ec7784f1bd10",
-      "sha512": "9f1debd4daa7bfd63db8423c42023fbdfa2ed070b337a5e471ccaf50c3bf34f797e1a4ad68a64bc6ce1e213ea32636720f548ecd37b83dd3be58f079b73bcb7d",
+      "size": 969758,
+      "sha256": "20704089f6bc7f3ba8be9072d496b8f72c9068a0cf9e380038e27563c75e9bcd",
+      "sha1": "38fe560cd089448960c4d01efd7fcd316b93051b",
+      "sha512": "2344f901b41bde8f663c5afe38e8a2897439e5f50398aaa0a2567617b3e863c498eb3761a5292af2b3f69c0ba52cb80b22ca698b82f5b3c1c2b24e47654fa1f1",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create-new-age-1-1-7f-26-3-78f2fd56.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create-new-age-1-1-7f-26-3-20704089.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4563,12 +4563,12 @@
     {
       "path": "mods/lne_wizards-fabric-1.3.2+26.4.jar",
       "side": "both",
-      "size": 514751,
-      "sha256": "d3e63e22c73060a273fabf2e2698aabee6bca6d506cc677732bc0cbadc8fcf82",
-      "sha1": "ef60eeed9b51f415a1eb95ed09676e91496598e4",
-      "sha512": "5c92934f596aa636dced45deae1f34323ed6f2cc70bc950bbeac9815776f7b3ea4f8e81386fdecbec2a377ab084d183143fffea395773057aa93f45b527ad8dd",
+      "size": 514747,
+      "sha256": "abe6b3baa9db479545dab6ee24fe442f48b26d465f4ff52af2543d7e74ee476c",
+      "sha1": "a28d40c4383137df499589da7657439174decbdf",
+      "sha512": "052f08857b59d2c0d48e1232aaf3e0a5e913edfb788e22277d73082059d9137c31c557a83f4ed8ca7e1d593a6a45c90e445fdf7dcfbecd5afcea6773ba6750c8",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_wizards-fabric-1-3-2-26-4-d3e63e22.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_wizards-fabric-1-3-2-26-4-abe6b3ba.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8679,11 +8679,11 @@
     {
       "path": "options.txt",
       "side": "client",
-      "size": 24995,
-      "sha256": "88a5d46af684690bc0925e001fa4e7e6db98172c2e9267f94a64af8a55bc2e0f",
-      "sha1": "89aa35cd34b9fd2b29be30ee741b37c6d57158e5",
+      "size": 25419,
+      "sha256": "a63d08e61cbe2d59ed1286a2725cd1d5302058946f9681c52034c013532d8feb",
+      "sha1": "10507f5e590c88dedf80686ee554b04f02d8e158",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/ba4dc1fa08e7c7e868adbd6854d32dbf4bcdc612/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8694,7 +8694,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/ba4dc1fa08e7c7e868adbd6854d32dbf4bcdc612/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8705,7 +8705,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/ba4dc1fa08e7c7e868adbd6854d32dbf4bcdc612/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8716,7 +8716,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/ba4dc1fa08e7c7e868adbd6854d32dbf4bcdc612/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8746,8 +8746,8 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 421200,
-      "sha256": "2a752a63da6b94a751625467f31b572dbbac2a40d63057fdf8a212d1b2d7e863",
+      "size": 421205,
+      "sha256": "52beeb17e18a3d3f1ba035cb4dae68f673d46f333983edf26456528e1bea3488",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
       ]
@@ -8766,8 +8766,8 @@
       "id": "paxi-datapacks",
       "side": "both",
       "extract_to": "config/paxi/datapacks",
-      "size": 2212139,
-      "sha256": "96139eb838c9d313ae8da85c1902e66d9b5c6e2279ac89643b59ecc852666873",
+      "size": 2212153,
+      "sha256": "c213b958609f707c8f9ee5687e908362ced8a4c36c0028884f01622a3fa23cb4",
       "urls": [
         "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/paxi-datapacks-v64.zip"
       ]
