@@ -87,12 +87,12 @@
     {
       "path": "mods/additional_rpg_jewelry-fabric-2.4.1+26.4.jar",
       "side": "both",
-      "size": 250057,
-      "sha256": "7415317b99558ab4672f7af86f40b37dfa1bd35dfb17d182741e7d5d98fac9b7",
-      "sha1": "dd91556db1c0d6d3de9f4e14c1218c375a64eae2",
-      "sha512": "6b3bb44addb165ee4fdce230e51e6667b7cbcee2ca2ebcbaac2f8814865e5a4169e4ee34f3c720c7e8a0d01ab200f7fecb0379cc98fe6ae6f9286e41f2a67b15",
+      "size": 251715,
+      "sha256": "66e2bb902e15047d0946e6a77af42d2b091c3986cb18889c2b2530581e87a60c",
+      "sha1": "08973054f52e3f4dbc3d9c07384f2a23a5d256bb",
+      "sha512": "ed9baa25e9bb8448e640c41962546b478b272f5d158b03286675df5c1bf944e287cc90b0d7d043e4effb6f9b485a04fef4c87d7b01aa8a383eb58864123c4bf5",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-additional_rpg_jewelry-fabric-2-4-1-26-4-7415317b.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-additional_rpg_jewelry-fabric-2-4-1-26-4-66e2bb90.jar"
       ],
       "preserve_if_exists": false
     },
@@ -795,12 +795,12 @@
     {
       "path": "mods/berserker_rpg-fabric-3.2.1+26.4.jar",
       "side": "both",
-      "size": 567868,
-      "sha256": "a9d29231b31f13ac5613ce2077037b3fadab6c5b6103979a52b13f3014a5ae8a",
-      "sha1": "736d196cb3d93feb4ec3255da8861d2b1f50b43c",
-      "sha512": "4e9c11b58df077d452da07d32b7ce65cc89a3ac06b967f98e222462d2a1a6f95313b68f3ebc0d1de4649216cbabd9b0ae0b5c3b6a44524678adfd54902db8072",
+      "size": 570071,
+      "sha256": "cd500357c973921c08966a830d79c8a4dc116cc46a90c37389f5bb7024771d59",
+      "sha1": "39916f5d1fd1bdfb4f7ae4d93722b563cb484d95",
+      "sha512": "248f3a1c87f77383d8219686a47b0f38660e853452559f2ca24ff35f5a3b275fb0b41e04d6ed2c7e102860c6cadfa1bba94a99425d066911c15f2c3cb2eec7bc",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-berserker_rpg-fabric-3-2-1-26-4-a9d29231.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-berserker_rpg-fabric-3-2-1-26-4-cd500357.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1683,12 +1683,12 @@
     {
       "path": "mods/create_connected-1.3.4+fly-mc26.3.jar",
       "side": "both",
-      "size": 6546744,
-      "sha256": "1c8df1f94a77abe518935a95550d8c3dad5252c754b0b4dbae294aa16f237081",
-      "sha1": "fea862da107b948bf95479abdef6ab012949cb2f",
-      "sha512": "703affec2603234c4d18cde01ce7cbaf93f46a32ad7a79c2c2ec9b1efb69858518b4575bd6d225557dbca44e623f4674580e39daf3fe0a636c06b1c50732cc94",
+      "size": 6546766,
+      "sha256": "b5b73115273c597836cee3f2e63007e70acfd247f5671215c1a6aa7ec7047cb4",
+      "sha1": "d774a33063a721278e2c76bbbfa11b4424b7f5f4",
+      "sha512": "472d02e2d74e14d901b44369f25e28f6f3645841e6063b5832c037ba3a368bd0afc393cb51fbf0c35969585d44db7ad73fc5116b1024c4297177b1cf8fc3b435",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_connected-1-3-4-fly-mc26-3-1c8df1f9.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-create_connected-1-3-4-fly-mc26-3-b5b73115.jar"
       ],
       "preserve_if_exists": false
     },
@@ -2211,12 +2211,12 @@
     {
       "path": "mods/druids-fabric-1.4+26.4.jar",
       "side": "both",
-      "size": 430799,
-      "sha256": "5402cb24770fdfc2f8ad04376bf632f6e726036acd90a1b06a0ab302fe60130d",
-      "sha1": "c02113e6dedfb4f4318ca72401f184f43338b57b",
-      "sha512": "92496554fe81546a0c0a439f6b701769b972d318b671fbb2785b8ae46073c7a32357ec9a7a9d117ffac58e1eb1ce9d5ca91e03f986ef3271112aca5c823b1100",
+      "size": 433448,
+      "sha256": "553851e421ee7bef69843a9fe65816122eb4290c3a67038be9c15198647ca020",
+      "sha1": "7b5bf8d8c731a2e8bfc25c89432d43cfb7c66846",
+      "sha512": "bc1df4de7c72c435d0008ee431891d59e7a817995b4d332ec7b31c000011798b33e9c6d3baa47d8ffaea7267ec975a97e67b18f63d4cab4a003fedd8eff74215",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-druids-fabric-1-4-26-4-5402cb24.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-druids-fabric-1-4-26-4-553851e4.jar"
       ],
       "preserve_if_exists": false
     },
@@ -2511,12 +2511,12 @@
     {
       "path": "mods/elemental_wizards_rpg-fabric-3.2.3+26.4.jar",
       "side": "both",
-      "size": 1318852,
-      "sha256": "f0356255c381f8e7c2e6d98a33ca0387c1747f8b54af5b812f9893ac3c849bdf",
-      "sha1": "ebc2128390088886dbfd28006e4f47debd4bf257",
-      "sha512": "11b5db795d8201c630f468c07c148eb4d6d6e64e239e2d5c6d197e9ea9a98ffd539a60dafe317f1f44e842ceacea14edf8dfdc8513786f1f5620d04f5b8dc01a",
+      "size": 1323006,
+      "sha256": "18683f94b687b4afbbd4110b529d8d504dda8fe4200fd24b58d070bd92a670f6",
+      "sha1": "c33f732848a2fa03c634a6f4fe3ad53ca33fe5a2",
+      "sha512": "a85ddeb393ac6a12f1e4d1835a5e8cae53808f1cb9813bfefea56095d206b2ba920ddea94b1ec6aab4a5019c73ba52c8327ca191d0aba76807a0b56d94a1af40",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-elemental_wizards_rpg-fabric-3-2-3-26-4-f0356255.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-elemental_wizards_rpg-fabric-3-2-3-26-4-18683f94.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4527,48 +4527,48 @@
     {
       "path": "mods/lne_archers-fabric-1.3.1+26.4.jar",
       "side": "both",
-      "size": 1008303,
-      "sha256": "b81b762aeb82ebb4f95c81ae63e84d5cdb25139e505f393bc95db3cf6a2ac66a",
-      "sha1": "6f43d7936920e83e31d11eb5186ffac1c912b172",
-      "sha512": "6312f06356a76871e8eeb8a2b5eecf5e872623061c3dbebaaf0ac12514388acd671183590a5c9169efce87cbeeec4ca561602f7d8c75ce40604b6cd6ae88c59a",
+      "size": 1009766,
+      "sha256": "ee7d565ac7da86f15a7f84fd63760fedc00c3cddc5f45c2817397f52e966944b",
+      "sha1": "262433bbf885ea99ec1a1603a05f135223b77339",
+      "sha512": "1d93df64ba89c872afe044455af81fdc43a97327efcb566bc96ab562399a5dbcab30893e9ad679df79882e23ccd9e9c42fb15d8581bd5c39290dd4dc907fa129",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_archers-fabric-1-3-1-26-4-b81b762a.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_archers-fabric-1-3-1-26-4-ee7d565a.jar"
       ],
       "preserve_if_exists": false
     },
     {
       "path": "mods/lne_paladins-fabric-1.3.1+26.4.jar",
       "side": "both",
-      "size": 464927,
-      "sha256": "5e6a5bb767fac017dd978d28f48886127e514efc6344f38e391641bb0c8e6ac7",
-      "sha1": "f14f8e6e5a1843c26bf084c7093795f70df9601d",
-      "sha512": "08cc9f86b4ba540583518d0aab875bbb915a1b362f496d4293ebe354c671e979f8e56bdc5d50b808bdf0f87d84f37b8ab2ba9ba03b28e0128d6a8e84a99b7966",
+      "size": 465925,
+      "sha256": "1058be48ffad55c6939e3880aa04ad60da65187ee75469da9c3cb7a8da1a7d84",
+      "sha1": "75f349d8f9dbf387a0c41eb55e2f526cc177eff9",
+      "sha512": "340d67277f8fd8a363e9c80d6dea1566cbfabc248d3345b03c52c30835a1544afe22ced0f7bb963742619297ee833057ee5b9f87b2849c305c97f404d7ef5643",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_paladins-fabric-1-3-1-26-4-5e6a5bb7.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_paladins-fabric-1-3-1-26-4-1058be48.jar"
       ],
       "preserve_if_exists": false
     },
     {
       "path": "mods/lne_rogues-fabric-1.3.1+26.4.jar",
       "side": "both",
-      "size": 315181,
-      "sha256": "3444a68a58808895a899a267c1aee127b1f204e4f2b3a59224d568ddbff2aa47",
-      "sha1": "09fda86a44727129b3a9a99ddcae0aabfe0424d3",
-      "sha512": "6e8b214d4bedcdc2fb737581184b22d36f58628c5c6ba37bdfa3ba0c83ed4d4dbd545fc4b8370cc5787e9e6e2ed360687dc50db8465c2952f4cc96abd03ce845",
+      "size": 315995,
+      "sha256": "e208ca366169fdc7c3b5fdd81ffdeab44c9c487e0acdb947b6763264b4fc0da5",
+      "sha1": "e1a1c4cffd88b5397f3047d536cd5c21b826237a",
+      "sha512": "f1ed81c0d9e67a20bfffa116836e2bb63d6e2430afe79ee539c325c20ddbfbaf07e7e47b671df98c210e69dedd0a47494673a7086c3667d9d6b30fc3aa3da158",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_rogues-fabric-1-3-1-26-4-3444a68a.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_rogues-fabric-1-3-1-26-4-e208ca36.jar"
       ],
       "preserve_if_exists": false
     },
     {
       "path": "mods/lne_wizards-fabric-1.3.2+26.4.jar",
       "side": "both",
-      "size": 513321,
-      "sha256": "580c55c978accf883e06b840bcb7b2014a21d8ecf16462d58f1626f7ccfb34b0",
-      "sha1": "8f861b461cb0edb3c5f67668b1cf6b43d9aaec61",
-      "sha512": "0466646f5721500845664f0c97dc0919e406b466f152655a6aceec0d5b64812f29cf62ac5847cf0f895a83bea4d056dcd9cbb1e45683d6f362f239fb6970c09f",
+      "size": 514751,
+      "sha256": "d3e63e22c73060a273fabf2e2698aabee6bca6d506cc677732bc0cbadc8fcf82",
+      "sha1": "ef60eeed9b51f415a1eb95ed09676e91496598e4",
+      "sha512": "5c92934f596aa636dced45deae1f34323ed6f2cc70bc950bbeac9815776f7b3ea4f8e81386fdecbec2a377ab084d183143fffea395773057aa93f45b527ad8dd",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_wizards-fabric-1-3-2-26-4-580c55c9.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-lne_wizards-fabric-1-3-2-26-4-d3e63e22.jar"
       ],
       "preserve_if_exists": false
     },
@@ -4599,12 +4599,12 @@
     {
       "path": "mods/loot_n_explore-fabric-1.1.3+26.4.jar",
       "side": "both",
-      "size": 15172480,
-      "sha256": "a39fcd5f27438ed938c0b2204ea1d44bc5ac3e3a4e0bb20bbae39e4e71c92ca5",
-      "sha1": "f8f031845862b87b545f77cec54ea74cd51e216a",
-      "sha512": "67291b9934877a20d998d7c4185431fd82ec615212343c09de252acb766d762aa5675e515dd9fecabc3fefa52c2673423213baebd47dae16849ffc014a5cf3ac",
+      "size": 15185052,
+      "sha256": "20ad6cd2367e7a712a675534b1c52fc60c6e2f833e339dcbbaaa574b80b08107",
+      "sha1": "d1ff4cea0afd08dd89424b88d1995303c267041e",
+      "sha512": "ff31bd4f2f5340edadd951b5daf40556fa996e5fba1bd3b673bdefc7df80100de6daac83f47f6961f412e6cc72f2accd770a692b92d514f04e051a294ebf2796",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-loot_n_explore-fabric-1-1-3-26-4-a39fcd5f.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-loot_n_explore-fabric-1-1-3-26-4-20ad6cd2.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5283,12 +5283,12 @@
     {
       "path": "mods/more_relics-fabric-1.4.0+26.4.jar",
       "side": "both",
-      "size": 544320,
-      "sha256": "5126fe7400ed580be8361507b16537dbde361163d7f7ae1bdb3d00e89ef5626d",
-      "sha1": "4d77c5ef6bb4f6e036e4e42bbb7ac51587ce7f3e",
-      "sha512": "14ed8f2fccb0cabd0eb99b934eaadf9ba1dbeea6a0a2c79b6a15afe382c43eb3d8ce20f9161aee2a68cbdfbf622a5ee6a5ebf390b13a2e29e4c8773d75a3fbaa",
+      "size": 546762,
+      "sha256": "40032d95055d241869cb0bbdebfed9562db1ec2091be96deae8983067011f7e9",
+      "sha1": "e53e6a26bbab86de769506f1bcffac8dcdbb0dcf",
+      "sha512": "07375c68be908baabf7469020f0a0e5e5fbc4aeb52e9288cb0c64b6e960f07a0bbf505fe32f0097d753c8c70d3cfa327232db5409fa37fd544a8db420e1a12b4",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-more_relics-fabric-1-4-0-26-4-5126fe74.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-more_relics-fabric-1-4-0-26-4-40032d95.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5415,12 +5415,12 @@
     {
       "path": "mods/mrpgc_skill_tree-fabric-1.3.1+26.4.jar",
       "side": "both",
-      "size": 1560912,
-      "sha256": "7ab81383459dc2b64101724e4bf4a5dfda3b2d78eea49aad48645bbc71e5fdf6",
-      "sha1": "818ffd1812077b92d01e75fd6d6357ebafa591e2",
-      "sha512": "a4bd872b8ce2600717462e365758d6a15e57334b93f784a7d4ac365fe78a8bfc42cdadc30b41d1acc10f1464081ac69d0a0c4b6eb8a9f1635745eee8d4f60204",
+      "size": 1576933,
+      "sha256": "438f0f3a3f629a88021e9108e5fe8c9822b29bef767350ef4b6a671fef6772be",
+      "sha1": "4a863abc7918b8524bcf7589e6d228c0cd5e157c",
+      "sha512": "bb5370355cc9200e37d57f53654b60d0c2c4a77f6f394da2974f2169c12b4542ff05d2752133b39a58bb2960525a211eaa359bafb2d3fc6d25170d6281d00d93",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mrpgc_skill_tree-fabric-1-3-1-26-4-7ab81383.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-mrpgc_skill_tree-fabric-1-3-1-26-4-438f0f3a.jar"
       ],
       "preserve_if_exists": false
     },
@@ -6548,7 +6548,7 @@
       "sha1": "e3e7acbc5265c0ea96c2b5e64aaa481d0b0c3d10",
       "sha512": "f0ccc975eba965e64b5a3aca5f3e2143c10c4e15a5411da19ace632e4223bdf6adc2171369b9d525e2cbfc7d62e175b3731c03dff191c0d5661a2ba2a3517a87",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-roguelike-dungeons-fabric-2-1-4-mc26-4-2d4a6654.jar"
+        "https://cdn.modrinth.com/data/MFpvbNGE/versions/NNg1dur6/roguelike-dungeons-fabric-2.1.4%2Bmc26.4.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7155,12 +7155,12 @@
     {
       "path": "mods/soulwarden-fabric-1.0.4+26.4.jar",
       "side": "both",
-      "size": 409616,
-      "sha256": "de308816bddac9d0cc67243b8aec50f43340a1fe6bb3f91cf1f5f674296e023b",
-      "sha1": "11c490514cbf0361aeef229bb93eb9367b8bd962",
-      "sha512": "93657f655551e32ed85d70e2f36a0b5a61c041da2d7fd526de13c613459f3081ddd7de78fc31eb1e659f8bddf1c425ec73e1d5f2d0a0c38c8179312ec15a3c5e",
+      "size": 411294,
+      "sha256": "12718872692788365282ae5f62c9be6c0f383eb438463788b4ed16c2860e2d96",
+      "sha1": "83f46e98172c735f2fac2eb52c25ea2c15b13355",
+      "sha512": "c96332c38696c5d56b84415dae30201a89b3eab5b20c60aaf9a538a612ae5f7f0607cf061eab3f21a50d979f08ae10d65d18e05de41f033c1050ff02fd05066f",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-soulwarden-fabric-1-0-4-26-4-de308816.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-soulwarden-fabric-1-0-4-26-4-12718872.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7539,12 +7539,12 @@
     {
       "path": "mods/tavern_brawl-fabric-0.1.3+26.4.jar",
       "side": "both",
-      "size": 158790,
-      "sha256": "9398aa9ab461318cadae7f2c77164b6f336732ec4495d333c2d2a83c87eb7180",
-      "sha1": "ca6ef57374551e930a3ec16a34a771724a78e627",
-      "sha512": "f4984683214da8004c9fe0fbfb38bd0d497ad825d546ec1b9c3cd1bca619d14b8c2bb19788c7f29d415f35fb95e4791136b720e9fd33e48957a8ce7d2f48c141",
+      "size": 160281,
+      "sha256": "9d674baf8baa2c757fbdc1c96a85ef1db6894f600f6594ab13a74c894959e202",
+      "sha1": "d3ea030df9623ff1ff38b8ea7f50d0b8ef97fc7c",
+      "sha512": "f5d4e0b1393d5a44245fab8cf3dce45d3764c5b492ea7f2913f187036e0144939cb81c229a12c0eb718e97a2bc864b498f0e1283aee44a71b71c6e4ddbd648fc",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-tavern_brawl-fabric-0-1-3-26-4-9398aa9a.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-tavern_brawl-fabric-0-1-3-26-4-9d674baf.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8307,12 +8307,12 @@
     {
       "path": "mods/witcher_rpg-fabric-3.2.2+26.4.jar",
       "side": "both",
-      "size": 1600526,
-      "sha256": "78bdefcf78491a9e69a2c43aff7f2fd687794329d46b7bae4cb1faabd67cf13c",
-      "sha1": "cad975293e1a8a5511ec0dc3e184b04dcb781523",
-      "sha512": "3e0a43cfa420bf39052e2173b8cc89e183c846057359588bd3a95c301ff13ece12490d0d235572b2f47049dc2c2fae867a3b50025afeec8f6427d412d2c3357c",
+      "size": 1609392,
+      "sha256": "3613d5676e5a93f6a854a5636272cd723db65b7cc6444c2e5b8225d1addacea4",
+      "sha1": "065ee937177c2b2d5900866148b2003ff95cd02d",
+      "sha512": "6ac7e6c6a3e6d1bb6061aa7812881ef1e3664bf5596b7257c39f9b928bd9415163e657b9ed67defde661bec5eeaca35ae0e31b6cfc0f6e07e4874549df79d9d5",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-witcher_rpg-fabric-3-2-2-26-4-78bdefcf.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-witcher_rpg-fabric-3-2-2-26-4-3613d567.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8683,7 +8683,7 @@
       "sha256": "88a5d46af684690bc0925e001fa4e7e6db98172c2e9267f94a64af8a55bc2e0f",
       "sha1": "89aa35cd34b9fd2b29be30ee741b37c6d57158e5",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8694,7 +8694,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8705,7 +8705,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8716,7 +8716,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/eb92c2bdc824b64955a9b0d378b89543a97582c3/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/559e07ab4d8182d2c98ac70631b8588f0d205b37/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
