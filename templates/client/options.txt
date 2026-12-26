@@ -187,7 +187,7 @@ key_key.adventurez.dragonfirebreath:key.keyboard.unknown
 key_key.ae2.wireless_terminal:key.keyboard.unknown
 key_key.ae2.portable_item_cell:key.keyboard.unknown
 key_key.ae2.portable_fluid_cell:key.keyboard.unknown
-key_key.ae2.guide:key.keyboard.g
+key_key.ae2.guide:key.keyboard.scroll.lock
 key_key.ae2.wireless_pattern_encoding_terminal:key.keyboard.unknown
 key_key.ae2.wireless_pattern_access_terminal:key.keyboard.unknown
 key_key.ae2.ae2wtlib_restock:key.keyboard.unknown
@@ -215,7 +215,7 @@ key_key.antarchy.royal_inversion_toggle:key.keyboard.unknown
 key_key.antarchy.royal_boundary:key.keyboard.unknown
 key_key.antarchy.portal_gun_zoom:key.keyboard.unknown
 key_key.antarchy.portal_gun_reset:key.keyboard.unknown
-key_key.antos.archive_lookup:key.keyboard.z
+key_key.antos.archive_lookup:key.keyboard.menu
 key_key.antos.toggle_task_tracker:key.keyboard.unknown
 key_key.antos.open_antos:key.keyboard.unknown
 key_key.archon.infernal_coat:key.keyboard.period
@@ -227,7 +227,7 @@ key_artifacts.key.scarf_of_invisibility.toggle:key.keyboard.unknown
 key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown
 key_keybinds.bettercombat.feint:key.keyboard.unknown
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
-key_key.botania_corporea_request:key.keyboard.c
+key_key.botania_corporea_request:key.keyboard.pause
 key_key.buildguide.openbuildguide:key.keyboard.unknown
 key_key.buildguide.toggleenable:key.keyboard.unknown
 key_key.buildguide.setorigin:key.keyboard.unknown
@@ -550,8 +550,8 @@ key_key.iteminteractions.pop_nested_item:key.keyboard.x
 key_key.iteminteractions.push_nested_item:key.keyboard.c
 key_key.iteminteractions.toggle_item_contents_tooltip:key.keyboard.unknown
 key_key.iteminteractions.toggle_item_held_by_cursor_tooltip:key.keyboard.unknown
-key_powergrid.keyinfo.rotate_component:key.keyboard.r
-key_powergrid.keyinfo.switch_layer:key.keyboard.x
+key_powergrid.keyinfo.rotate_component:key.keyboard.keypad.decimal
+key_powergrid.keyinfo.switch_layer:key.keyboard.keypad.enter
 key_trackwright.key.lock_radius:key.keyboard.keypad.multiply
 key_trackwright.key.lock_widest_turn:key.keyboard.unknown
 key_trackwright.key.shape_bore:key.keyboard.keypad.divide
