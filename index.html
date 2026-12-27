@@ -353,40 +353,10 @@ img.pixel-sprite {
 }
 
 .hero-lead {
-  margin: 0 0 24px;
+  margin: 0 0 26px;
   font-size: 1.02rem;
   color: var(--ink-muted);
-  max-width: 58ch;
-}
-
-.hero-metrics {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 11px;
-  margin-bottom: 24px;
-}
-
-.metric-plaque {
-  padding: 12px;
-  background: linear-gradient(160deg, rgba(33, 27, 42, 0.9), rgba(20, 16, 27, 0.92));
-  border: 1px solid var(--border-rune);
-  border-radius: 8px;
-}
-
-.metric-plaque strong {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 1.12rem;
-  color: var(--gold-forge);
-  line-height: 1.25;
-}
-
-.metric-plaque span {
-  display: block;
-  font-size: 0.77rem;
-  color: var(--ink-muted);
-  margin-top: 3px;
-  line-height: 1.3;
+  max-width: 48ch;
 }
 
 .hero-actions-stack {
@@ -2673,9 +2643,6 @@ table.tome-table tr:last-child td {
   .hero-lead {
     margin-inline: auto;
   }
-  .hero-metrics {
-    grid-template-columns: repeat(2, 1fr);
-  }
   .grimoire-shell.is-active {
     grid-template-columns: 1fr;
   }
@@ -2866,31 +2833,10 @@ table.tome-table tr:last-child td {
       <div class="cover-intro">
         <div class="cover-crest-row">
           <img src="data:image/png;base64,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" alt="">
-          <span class="version-pill">Prominence II · Hướng Dẫn Chơi RPG</span>
+          <span class="version-pill">Hướng Dẫn Chơi RPG</span>
         </div>
-        <h1 class="hero-heading">Cẩm Nang Chơi<br>Prominence II: RPG</h1>
-        <p class="hero-lead">
-          Hướng dẫn trực quan toàn bộ hành trình trong <strong>Prominence II: RPG</strong>: lộ trình cốt truyện 6 giai đoạn tại Vương Quốc Vaaz &amp; Kỷ Nguyên Hasturian, kho vũ khí, giáp &amp; công thức chế tạo, 12 Cổ Vật Huyền Thoại, 26 lớp nhân vật kèm cây thiên phú &amp; phép thuật, hồ sơ 36 Boss, quái vật 10 chiều không gian, dây chuyền cơ khí và hệ thống bếp núc.
-        </p>
-
-        <div class="hero-metrics">
-          <div class="metric-plaque">
-            <strong>6 Giai Đoạn</strong>
-            <span>Lộ Trình &amp; Cốt Truyện</span>
-          </div>
-          <div class="metric-plaque">
-            <strong>26 Lớp RPG</strong>
-            <span>Thiên Phú &amp; Phép Thuật</span>
-          </div>
-          <div class="metric-plaque">
-            <strong>36 Boss</strong>
-            <span>Quái Vật &amp; 10 Đa Cõi</span>
-          </div>
-          <div class="metric-plaque">
-            <strong>12 Cổ Vật</strong>
-            <span>Chế Tạo, Cơ Khí &amp; Bếp</span>
-          </div>
-        </div>
+        <h1 class="hero-heading">Cẩm Nang<br>Prominence II: RPG</h1>
+        <p class="hero-lead">Tra cứu nhanh lộ trình cốt truyện, trang bị, phép thuật, Boss và công thức chế tạo.</p>
 
         <div class="hero-actions-stack">
           <button class="btn-forge" id="btn-open-grimoire">Mở Cẩm Nang Hành Trình</button>
