@@ -5103,12 +5103,12 @@
     {
       "path": "mods/Modern-Industrialization-1.8.6+26.3.jar",
       "side": "both",
-      "size": 6179085,
-      "sha256": "e76e703c025fe01c4a6dcb474f75dc7214529728cfdabc80662a0c97d9abcafe",
-      "sha1": "1ac255c25e786cd3eb0b9d809d98b953d46dabf8",
-      "sha512": "178ba0bb635086a484c6439af29d9a5d4b39f29f6e3b9debbba4b8f4c7471395926acbcd4f524a853afe4deed0689488e56a5864f12f8aa618dfbfdc61b4d5e9",
+      "size": 6015013,
+      "sha256": "deadf054fba34180ed1fc2baf03504e49becffd862eb386a5d9fbf7756eee6e3",
+      "sha1": "1613009c7994000dc99cef15bbd6c39f321c4c50",
+      "sha512": "043790cebb999db48188b7f80383172bc1faecc1db8deda78a1f397493d7c8d74b0d2c58f9a2678d81624233806ecd93f62d4fe2d001d2a9c580ceb966889777",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-modern-industrialization-1-8-6-26-3-e76e703c.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-modern-industrialization-1-8-6-26-3-deadf054.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8683,7 +8683,7 @@
       "sha256": "b79dffa03580166213e1801ea97ef4c2bdeefac18c355746f3beb2e2362f1404",
       "sha1": "3af2cb38736693b8a8ee67b38b2e46527cc5c108",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/9d2b388647dfdd910b887a55c61f9db0b0df1509/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/244d9d87b8790cee9e0301beb392919e49d17d56/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8694,7 +8694,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/9d2b388647dfdd910b887a55c61f9db0b0df1509/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/244d9d87b8790cee9e0301beb392919e49d17d56/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8705,7 +8705,7 @@
       "sha256": "32a6c7ed0f2d6d126328e6c0c11204d3de9673628bdbcdb2e2cfba38af3eac0b",
       "sha1": "1067392640bc3cd223e2124344ee280467c3b208",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/9d2b388647dfdd910b887a55c61f9db0b0df1509/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/244d9d87b8790cee9e0301beb392919e49d17d56/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8716,7 +8716,7 @@
       "sha256": "83e1c8f706d0df39ad39fb900f2d99ddeefca946e8d4ddc5bc5cc3d37093b70a",
       "sha1": "43e20be2f9994867e717333f94b36a454a0f9261",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/9d2b388647dfdd910b887a55c61f9db0b0df1509/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/244d9d87b8790cee9e0301beb392919e49d17d56/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
