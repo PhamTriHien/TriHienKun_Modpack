@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "trihienkun-prominence-ii-26-4",
   "name": "Prominence II: RPG [MC 26.4.1 Fabric]",
-  "wave": "V69",
-  "version": "26.4.1-v69",
-  "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (735 client / 629 server mods — Wave V69 RAM & boot optimization with ModernFix dynamic resources, mipmapLevels=0, and Dynamic FPS menu cap).",
+  "wave": "V70",
+  "version": "26.4.1-v70",
+  "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (735 client / 629 server mods — Wave V70 fixes MC 26.4.1 OIT / improvedTransparency RenderPipeline crashes across CompatRenderPipelines, CompatOitPipelineSet, and PreparedRenderType).",
   "minecraft_version": "26.4.1",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -1160,7 +1160,7 @@
       "sha1": "dd69e58f42be79cd133bedf5fb5e2cbad5ea9a0b",
       "sha512": "dfe3a32c5b6079dea87818b6ded4a68d34cf0ca7e2b20795535103257fca1c9a857a7bdee26862ec890e2a3fb6ddeb4d51b161982231c98fc8fadccce3137a64",
       "urls": [
-        "https://cdn.modrinth.com/data/XwBDibES/versions/bpnkXv0W/BuildGuide-26.4-0.4.9.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/mod-buildguide-26-4-0-4-9-b38b807a.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7851,12 +7851,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 328075,
-      "sha256": "bacd95bea4a6f4d983569e4a64997fc5fb91ee2a4650a8e29140257359bad3fb",
-      "sha1": "30e37745825499f8a669401c3ae72f351bbd37a2",
-      "sha512": "d332919058ff17d500941f775e2d0d3e1f6ecb9ca2bce90380c36cc1b76af7bfa6b8c0c40ae107b018e1b9d850196899cbc6b153116f8a888cbb4f548f04de21",
+      "size": 334200,
+      "sha256": "33d934192e31263e3b450994056d6f5e96bd0b2501c25cac13ef8196a803f2ca",
+      "sha1": "b56d2dadd4540e5a32f35c633b9c082d6662ee8e",
+      "sha512": "f8caeffa72ecf14b2b0b4963279b226253442fc821c7e79501fb383b2cf1fba49e998e3c5a0338f3ea8c6f3b85cc76f17360ba131131838b9c9a32801b0e718c",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v67/mod-thk-compat-264-1-0-0-bacd95be.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/mod-thk-compat-264-1-0-0-33d93419.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8839,7 +8839,7 @@
       "sha256": "b79665f9554106f0d14bcc6ff352da389aef21b022c1b6868675b0c724ce11ef",
       "sha1": "37f9ba772e3db9554c40ee6a31b1a668fd5d2a27",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c73815169c164a9936274eede188e657a6d57ad9/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8850,7 +8850,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c73815169c164a9936274eede188e657a6d57ad9/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8861,7 +8861,7 @@
       "sha256": "5c23a3f13a2821cae5c6115a0a620ed9c85f50f6fb05822d5d53b00be2accf25",
       "sha1": "eadb5ad7603a6a1026ef2aa60b5b3af2ae134b81",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c73815169c164a9936274eede188e657a6d57ad9/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8872,7 +8872,7 @@
       "sha256": "3efbeddae529c18a4a80f67580ce9a1ef68ef45ab64b8df331046b9933b23640",
       "sha1": "7dc5f02eeb7a3f416547a737f99d6a635bc68677",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/c73815169c164a9936274eede188e657a6d57ad9/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8892,30 +8892,30 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4472557,
-      "sha256": "0518d9d67228f782e103176daa15696b583f5849047731122cae135419d588e4",
+      "size": 4472223,
+      "sha256": "1b7cf578428ffe80157d52f194f33fd829737d041953c6ed3bb71cd315c18a02",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v69/config-shared-v69.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/config-shared-v70.zip"
       ]
     },
     {
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 420271,
-      "sha256": "2533158c630ee3ab77576e5edb094daa659859bbdbed174a6522f29b5df51fc6",
+      "size": 420605,
+      "sha256": "4b06a5ed2d76c948eff40d324fdd8f74ce968b0592024910eac44bd81ddac14d",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v68/config-client-overlay-v68.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/config-client-overlay-v70.zip"
       ]
     },
     {
       "id": "config-server-overlay",
       "side": "server",
       "extract_to": "config",
-      "size": 493075,
-      "sha256": "171ce0557540ae28234d8d72454eb670019b7fdc1da6361b06df1e32f2cd74c0",
+      "size": 493408,
+      "sha256": "8f1983c783255835674e499a059fc864b9ea392509b07dbbcae1953fd9544020",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-server-overlay-v64.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/config-server-overlay-v70.zip"
       ]
     },
     {
