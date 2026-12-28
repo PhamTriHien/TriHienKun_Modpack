@@ -27,7 +27,7 @@ textureFiltering:0
 maxFps:120
 improvedTransparency:false
 inactivityFpsLimit:"minimized"
-mipmapLevels:4
+mipmapLevels:0
 narrator:0
 particles:0
 reducedDebugInfo:false
