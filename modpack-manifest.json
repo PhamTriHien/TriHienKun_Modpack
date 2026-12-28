@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "trihienkun-prominence-ii-26-4",
   "name": "Prominence II: RPG [MC 26.4.1 Fabric]",
-  "wave": "V65",
-  "version": "26.4.1-v65",
-  "description": "Prominence II: RPG upgraded to Minecraft 26.4.1 Fabric (735 client mods / 629 server mods, expanded farming & culinary mods, GraalVM 25 optimized).",
+  "wave": "V66",
+  "version": "26.4.1-v66",
+  "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (735 client / 629 server mods, offline signaling spam silenced, Incendium structure configs synced, GraalVM 25 optimized).",
   "minecraft_version": "26.4.1",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -3992,7 +3992,7 @@
       "sha1": "88a592517052b62d01dc2f166f6bdfb7671283fe",
       "sha512": "fa1cab90dc7583b63af043783f6d074c15943fe106fbebdaa400ac35d768d92fc292ba217f75528c688382dff607d5cb2fbace686951fd95ef88d913838d22b8",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v65/mod-integrated_api-fabric-26-4-1-10-1-e7235d31.jar"
+        "https://cdn.modrinth.com/data/V6fKbpBN/versions/RpHR08Ov/integrated_api-fabric-26.4-1.10.1.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7851,12 +7851,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 326988,
-      "sha256": "a43e706ce9d19e87d800ad73cc404efb8392c7e098cdee3fc7b5803b483b80db",
-      "sha1": "886db383d1e5bcadbc0c511cd94ea3a414b404d7",
-      "sha512": "cb10e9f33fcc1876a56d0b6e06537178f31941f7e5996d1cbb6b4f538459564a538cf25894b490eb1dac7e8b12f59cbb4c08ce6d3d379682c3a4af516d247d97",
+      "size": 328070,
+      "sha256": "37d627513d365166c4dd035705293ae0fd07570e1b94b2c910c6fc51a2439a12",
+      "sha1": "a152c34ad5f18d6e2997847c0a94155384a31303",
+      "sha512": "52bce7182a54c9592832357119733a27be0cf67a9a3ed44e0cb6831ae300a81b73028767de703c17ea7a656a652bcef2f3f32e704f3f92c56f6a6413a588ce8f",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-thk-compat-264-1-0-0-a43e706c.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v66/mod-thk-compat-264-1-0-0-37d62751.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8839,7 +8839,7 @@
       "sha256": "b79dffa03580166213e1801ea97ef4c2bdeefac18c355746f3beb2e2362f1404",
       "sha1": "3af2cb38736693b8a8ee67b38b2e46527cc5c108",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/0c271e380d5ff7659de6b13340e48236214e31f9/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/6da09603b0ace6b8efa4177c0ab4df7f7a4f5b0e/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8850,7 +8850,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/0c271e380d5ff7659de6b13340e48236214e31f9/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/6da09603b0ace6b8efa4177c0ab4df7f7a4f5b0e/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8861,7 +8861,7 @@
       "sha256": "5c23a3f13a2821cae5c6115a0a620ed9c85f50f6fb05822d5d53b00be2accf25",
       "sha1": "eadb5ad7603a6a1026ef2aa60b5b3af2ae134b81",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/0c271e380d5ff7659de6b13340e48236214e31f9/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/6da09603b0ace6b8efa4177c0ab4df7f7a4f5b0e/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8872,7 +8872,7 @@
       "sha256": "3efbeddae529c18a4a80f67580ce9a1ef68ef45ab64b8df331046b9933b23640",
       "sha1": "7dc5f02eeb7a3f416547a737f99d6a635bc68677",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/0c271e380d5ff7659de6b13340e48236214e31f9/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/6da09603b0ace6b8efa4177c0ab4df7f7a4f5b0e/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8892,20 +8892,20 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4471783,
-      "sha256": "d28151349b19b9c86dd392a0daebf265a8d86c153b272bbc678ae43f1f06d163",
+      "size": 4472496,
+      "sha256": "a9e9bbc5f4016e9c548149ad1620fa462ae398133647f3c875c6c337fd435e97",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-shared-v64.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v66/config-shared-v66.zip"
       ]
     },
     {
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 421056,
-      "sha256": "14b5b6185d52176450731f68c317a6a9e0d2ecfa6c0825b6e53946916490394c",
+      "size": 420383,
+      "sha256": "1be472d3fd27f243e620b30a36761b158499364af8fe25c0c78dae12c4c59249",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/config-client-overlay-v64.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v66/config-client-overlay-v66.zip"
       ]
     },
     {
