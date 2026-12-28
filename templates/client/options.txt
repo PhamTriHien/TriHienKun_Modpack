@@ -492,8 +492,6 @@ key_key.immersiveores.showoutline:key.keyboard.unknown
 key_key.jei.maxTransferRecipeGui:key.keyboard.unknown
 key_key.jei.transferRecipeGui:key.keyboard.unknown
 key_key.otherPlayers:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.unknown
 key_key.repeatRecipeOrTrade:key.keyboard.r
 key_key.useful_ores.cancel_relay_selection:key.keyboard.unknown
 key_key.wands.area_diagonal_spread:key.keyboard.unknown
