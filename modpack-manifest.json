@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "trihienkun-prominence-ii-26-4",
   "name": "Prominence II: RPG [MC 26.4.1 Fabric]",
-  "wave": "V70",
-  "version": "26.4.1-v70",
-  "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (735 client / 629 server mods — Wave V70 fixes MC 26.4.1 OIT / improvedTransparency RenderPipeline crashes across CompatRenderPipelines, CompatOitPipelineSet, and PreparedRenderType).",
+  "wave": "V71",
+  "version": "26.4.1-v71",
+  "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (734 client / 629 server mods — Wave V71 fixes EMI EditBox.isActive() swallowing ESC/E/container keys, Neruina shield-block ClassCastException on Zombie/Husk/Ghoul, CarryOn grave pickup, combat_roll R & Xaero ESC inputs, container/status-effect UI overlaps, OpenAL/NativeImage stability, and startup speed).",
   "minecraft_version": "26.4.1",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -297,18 +297,6 @@
       "sha512": "2716bddc86fa0a294d340367a9499eebc6b9d5971cbca27f34cb68d97817a59f8200c26a9f2e63727328b8ef733d399a4b2184b64ff73aa6d63f3331bc355007",
       "urls": [
         "https://cdn.modrinth.com/data/fM515JnW/versions/KSL0eIGu/AmbientSounds_FABRIC_v6.4.1_mc26.4.jar"
-      ],
-      "preserve_if_exists": false
-    },
-    {
-      "path": "mods/amecs-bundle-1.6.7+mc26.4.jar",
-      "side": "client",
-      "size": 194061,
-      "sha256": "5ffed9878cb036a4c2fda1dbe8ecf6d6b810e162b93dd15211e838f6b981bbf6",
-      "sha1": "435023dfc22659df8e8a663ae3ab5697021ad8ca",
-      "sha512": "5c23aa5384f71b88c5057923844ea25d788cccc7ef9e21d75e9c12bbc30604ea7b986b145ae5a8baab1f688a417186d6486bce25ce6c35b48c761cbbb2e63095",
-      "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-amecs-bundle-1-6-7-mc26-4-5ffed987.jar"
       ],
       "preserve_if_exists": false
     },
@@ -1160,7 +1148,7 @@
       "sha1": "dd69e58f42be79cd133bedf5fb5e2cbad5ea9a0b",
       "sha512": "dfe3a32c5b6079dea87818b6ded4a68d34cf0ca7e2b20795535103257fca1c9a857a7bdee26862ec890e2a3fb6ddeb4d51b161982231c98fc8fadccce3137a64",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/mod-buildguide-26-4-0-4-9-b38b807a.jar"
+        "https://cdn.modrinth.com/data/XwBDibES/versions/bpnkXv0W/BuildGuide-26.4-0.4.9.jar"
       ],
       "preserve_if_exists": false
     },
@@ -2583,12 +2571,12 @@
     {
       "path": "mods/emi-1.1.24+26.3.jar",
       "side": "both",
-      "size": 1150915,
-      "sha256": "997dd06b9e51577fe5817d975e95e095bf86c561db6ef32da6a96bd9b8b34c6b",
-      "sha1": "ba1f3f3c4d4b6f8b7d2335638746c2b460bb12c3",
-      "sha512": "e9adf630fb35cd7bec6996e835f756a4d38e79d97ac29a55d19774dfa688bf62e9917ec39bf3037ac1ecc4a42f1a94f8fbd0527f92253bc1524d23283d3f55af",
+      "size": 1160907,
+      "sha256": "452016a3662500ee378d9568268d3ccc6375c0a00b912a11782a13aed1fba1fe",
+      "sha1": "22f0e52d556208b238abd9ee2074dbe8ac22f095",
+      "sha512": "3751d8e206fc1593938e1cbde4b0b5f65f79f2c61bfe5fbd6b638ac78f1f6d6826bcb87dc5b3e0ae0a646d5a96693fb439c782853639071bac4fe3e489869293",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-emi-1-1-24-26-3-997dd06b.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/mod-emi-1-1-24-26-3-452016a3.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5751,12 +5739,12 @@
     {
       "path": "mods/nitrogen_internals-26.3-1.3.5+26.3-fabric.jar",
       "side": "both",
-      "size": 1317735,
-      "sha256": "74148facc9736f7488066fb290c5859010cd587656b0e03969eb4523b5eafa32",
-      "sha1": "23357493afa4ed907a351e5558db13b0d3403dbb",
-      "sha512": "b1bb393a5cdacb1fe28d316c4d50ce282bb048f40353f841cd4955c3fbce52f5d2bd180a9294f5fa4e321da069b5a17a353cf13d875101f020aa514cccec461b",
+      "size": 1317745,
+      "sha256": "87642856f11fc5f03904e49e2458c2db6145edefed6b97eafd7dc95ed5944441",
+      "sha1": "9e670e68dcd9a4d2d45e0657f1008eb70e802530",
+      "sha512": "b890ff6025c8f95c54a43ac17dc62c36b2b5354930e53ba41f29a461baf8e1dbf79721ca2c5c96119eb47a31507e53cfdfea42a61797957f793791ae94389e3b",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-nitrogen_internals-26-3-1-3-5-26-3-fabri-74148fac.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/mod-nitrogen_internals-26-3-1-3-5-26-3-fabri-87642856.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7323,12 +7311,12 @@
     {
       "path": "mods/sound-physics-remastered-fabric-1.5.5+26.4.1.jar",
       "side": "both",
-      "size": 207097,
-      "sha256": "c9d55b7042dacfe66311d18e91ccb5a699f5be07f3629858b023143499c9324c",
-      "sha1": "aaafa6e89010ebc50c40f76587533dd8dab8f506",
-      "sha512": "8493aa319578cfa49b093c28ead2ca7e60fbc40eb58e158d5614c7f5a977ced4cdebb7915de26856fcc9dd7105e129a6b81b97e3a28c1a53ae666a589127e592",
+      "size": 204688,
+      "sha256": "4964d1f067f60764b62cd77626fea8f7ea60c48a57b5640235c9ac9ad49ef088",
+      "sha1": "cb65b851a7a4318c65dc2ffded950bce493ed856",
+      "sha512": "8df50fe1ddcf5b572341a544fcf141f0af25bffceeda244033b327a33ebd262a97fee700a465475c46eb6845c79366bb1bdef438c33c14d3204d311d6077a92c",
       "urls": [
-        "https://cdn.modrinth.com/data/qyVF9oeo/versions/7Btn3DqG/sound-physics-remastered-fabric-1.5.5%2B26.4.1.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/mod-sound-physics-remastered-fabric-1-5-5-26-4964d1f0.jar"
       ],
       "preserve_if_exists": false
     },
@@ -7851,12 +7839,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 334200,
-      "sha256": "33d934192e31263e3b450994056d6f5e96bd0b2501c25cac13ef8196a803f2ca",
-      "sha1": "b56d2dadd4540e5a32f35c633b9c082d6662ee8e",
-      "sha512": "f8caeffa72ecf14b2b0b4963279b226253442fc821c7e79501fb383b2cf1fba49e998e3c5a0338f3ea8c6f3b85cc76f17360ba131131838b9c9a32801b0e718c",
+      "size": 337854,
+      "sha256": "934c4c98d658053f7f7ac9f5586d5670c0a61b7bffddcdfa4faa36503d04b08d",
+      "sha1": "442d8df2f9f8cb217b109c54443de7ca7a8fb6a8",
+      "sha512": "fd408403e6fa11fd114d7e47286287bba188c58dd80f3001dc6a8bfd2fbd63c1d57310099c90c894b13dd8b687a7cb6b0dd6fdb1e469cd0ea0932fec41c9b72d",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/mod-thk-compat-264-1-0-0-33d93419.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/mod-thk-compat-264-1-0-0-934c4c98.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8835,11 +8823,11 @@
     {
       "path": "options.txt",
       "side": "client",
-      "size": 25873,
-      "sha256": "b79665f9554106f0d14bcc6ff352da389aef21b022c1b6868675b0c724ce11ef",
-      "sha1": "37f9ba772e3db9554c40ee6a31b1a668fd5d2a27",
+      "size": 25398,
+      "sha256": "e086eb662bfe0bae6da0137f40a56a5410d24bb0a3924d7c05bbe565da43735c",
+      "sha1": "8e8a2b241a21de11bd9da27d28d2d29802f6224d",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/client/options.txt"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b25e8d41ec13e88d1a29d9cded6ec57678bec03d/templates/client/options.txt"
       ],
       "preserve_if_exists": true
     },
@@ -8850,7 +8838,7 @@
       "sha256": "c1404d109d051c077e4fe4d8e5f1370cca2098a4a643480b6e4fcf645f15335a",
       "sha1": "d8d2d1d3523bde7f0d64d8ee0ac579091dd95637",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/server/server.properties"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b25e8d41ec13e88d1a29d9cded6ec57678bec03d/templates/server/server.properties"
       ],
       "preserve_if_exists": true
     },
@@ -8861,7 +8849,7 @@
       "sha256": "5c23a3f13a2821cae5c6115a0a620ed9c85f50f6fb05822d5d53b00be2accf25",
       "sha1": "eadb5ad7603a6a1026ef2aa60b5b3af2ae134b81",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/server/start.bat"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b25e8d41ec13e88d1a29d9cded6ec57678bec03d/templates/server/start.bat"
       ],
       "preserve_if_exists": false
     },
@@ -8872,7 +8860,7 @@
       "sha256": "3efbeddae529c18a4a80f67580ce9a1ef68ef45ab64b8df331046b9933b23640",
       "sha1": "7dc5f02eeb7a3f416547a737f99d6a635bc68677",
       "urls": [
-        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/38f54725bf69ada7983528be534aea1b8cbab09c/templates/server/start.sh"
+        "https://raw.githubusercontent.com/PhamTriHien/TriHienKun_Modpack/b25e8d41ec13e88d1a29d9cded6ec57678bec03d/templates/server/start.sh"
       ],
       "preserve_if_exists": false
     }
@@ -8892,30 +8880,30 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4472223,
-      "sha256": "1b7cf578428ffe80157d52f194f33fd829737d041953c6ed3bb71cd315c18a02",
+      "size": 4472662,
+      "sha256": "02cdc195e45d1ea3fded252e2ea2293fb4bea353125c3c865b9c8dc29ceb7674",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/config-shared-v70.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/config-shared-v71.zip"
       ]
     },
     {
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 420605,
-      "sha256": "4b06a5ed2d76c948eff40d324fdd8f74ce968b0592024910eac44bd81ddac14d",
+      "size": 420217,
+      "sha256": "157c5f3ad001f4f267afa265a8ddbb60781c379c00b0f92114541c5bbc1254ed",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/config-client-overlay-v70.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/config-client-overlay-v71.zip"
       ]
     },
     {
       "id": "config-server-overlay",
       "side": "server",
       "extract_to": "config",
-      "size": 493408,
-      "sha256": "8f1983c783255835674e499a059fc864b9ea392509b07dbbcae1953fd9544020",
+      "size": 493037,
+      "sha256": "055fc10a0d0918980a3eaa04dbaff7f2a262fd300462fa81a4540fcae9db8bda",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v70/config-server-overlay-v70.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/config-server-overlay-v71.zip"
       ]
     },
     {
