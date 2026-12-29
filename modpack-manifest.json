@@ -3,7 +3,7 @@
   "id": "trihienkun-prominence-ii-26-4",
   "name": "Prominence II: RPG [MC 26.4.1 Fabric]",
   "wave": "V73",
-  "version": "26.4.1-v73",
+  "version": "26.4.1-v74",
   "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (734 client / 629 server mods — Wave V73 raises MC 26.4.1 ClientboundUpdateAttributesPacket synced attribute cap from 128 to 4096 in thk-compat-264, fixing disconnects when joining or teleporting with >128 RPG attributes).",
   "minecraft_version": "26.4.1",
   "loader": "fabric",
@@ -7839,12 +7839,12 @@
     {
       "path": "mods/thk-compat-264-1.0.0.jar",
       "side": "both",
-      "size": 338633,
-      "sha256": "77e05fbf89ed97d1141c2539c7a91871a9206e35ea5e0b14824c75ec49c4559f",
-      "sha1": "ed795661d0e35fc94cdba08a7f44e95f669ea457",
-      "sha512": "c5237ed9ad872b61d0d605096fc0b0abe56095b04bc9fe51dcea281f6673203c39c2b4bfab45b7858883412e5d84c73d5d85dba7ae14e1d37dc76b98c249b59b",
+      "size": 344754,
+      "sha256": "6722fea253cdd010f9170d71b24e0dee9c856f5d44bca1cddd5a482911ba1a75",
+      "sha1": "6dc003a0b4246620e281dd7fd31b8391d48da4b7",
+      "sha512": "c66e068b3aef4d71593739b7836d39b2fea58e752e98972b91d245975fc12f1e862851787737405f897732ae24eddb57234767ebfd70cf8dfc9e699aaad433da",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v73/mod-thk-compat-264-1-0-0-77e05fbf.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v74/mod-thk-compat-264-1-0-0-6722fea2.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8880,10 +8880,10 @@
       "id": "config-shared",
       "side": "both",
       "extract_to": "config",
-      "size": 4472662,
-      "sha256": "02cdc195e45d1ea3fded252e2ea2293fb4bea353125c3c865b9c8dc29ceb7674",
+      "size": 4467953,
+      "sha256": "d2de1dc436c3ad4401a109047231ca071cccb389733ca97fb28e3e31a666dfd6",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/config-shared-v71.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v74/config-shared-v74.zip"
       ]
     },
     {
