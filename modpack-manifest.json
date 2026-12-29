@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "trihienkun-prominence-ii-26-4",
   "name": "Prominence II: RPG [MC 26.4.1 Fabric]",
-  "wave": "V71",
-  "version": "26.4.1-v71",
-  "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (734 client / 629 server mods — Wave V71 fixes EMI EditBox.isActive() swallowing ESC/E/container keys, Neruina shield-block ClassCastException on Zombie/Husk/Ghoul, CarryOn grave pickup, combat_roll R & Xaero ESC inputs, container/status-effect UI overlaps, OpenAL/NativeImage stability, and startup speed).",
+  "wave": "V72",
+  "version": "26.4.1-v72",
+  "description": "Prominence II: RPG on Minecraft 26.4.1 Fabric (734 client / 629 server mods — Wave V72 fixes wooden tool/weapon crafting across all 32 wood mods in MoreToolVariants/MoreWeaponVariants and enables 1-click chest transfer in Inventory Profiles Next).",
   "minecraft_version": "26.4.1",
   "loader": "fabric",
   "loader_version": "0.20.1",
@@ -5487,12 +5487,12 @@
     {
       "path": "mods/MoreToolVariants-1.2.7+26.1(2)-Fabric.jar",
       "side": "both",
-      "size": 926044,
-      "sha256": "392f81676fc64e8cdbb9b3e1a06cd7aab41fa65d8abb49efa670f08bdf9d0a34",
-      "sha1": "1f0f22659cbc4c5c95ead843b445b3e1f1076b48",
-      "sha512": "06bddfb6b9839f48b25141c114387d6addb40b12e1b602663ab059da4234ee31aa885dd4334aab3705d55da666bb2d79297f202443c0e6254d3e26b02e95fd3e",
+      "size": 926110,
+      "sha256": "cea7c7bbbb4dccd8bcfac71394298c5dfe162609f215ad376851b912235198f8",
+      "sha1": "144caa254547f39bc861a145e15bac5b1fab3116",
+      "sha512": "ec5f3545ad5d0a56f0a8f006a101608b7ba3b79b1ea58a04ed36afa1ebd6987b4b9e278beb279a165f4d151c1be0c5867af623d54d4c338ecfe352870fd589df",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v65/mod-moretoolvariants-1-2-7-26-1-2--fabric-392f8167.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v72/mod-moretoolvariants-1-2-7-26-1-2-fabric-cea7c7bb.jar"
       ],
       "preserve_if_exists": false
     },
@@ -5511,12 +5511,12 @@
     {
       "path": "mods/MoreWeaponVariants-1.6.2+26.3-Fabric.jar",
       "side": "both",
-      "size": 1225561,
-      "sha256": "368b4cf7e33bdc0216fe985d08abfaf28ae08b18c46176bb523814381495fd74",
-      "sha1": "8d4a151deb7a69966c7a508dc18e8c97d0509966",
-      "sha512": "48399f4f010fb9bb2356681d3391e9d492aa5e053da7ef614a8909d8c821b51678428aa6dd35fcc7c36f8b28b55d55151346a646c07fdecefe270e8da1cfbe28",
+      "size": 1180581,
+      "sha256": "641b1fae69bcae77bf7ddb94ab04385e70794fac2793b1206791615727f51fd6",
+      "sha1": "4a614ae73ee97e73402aaefed8355976ad912655",
+      "sha512": "8bbbc969693a25b2c46cefc7c62564907b9e067ca6864ddd644a471e538603df41c312d0f89ca488ae92e0ba08bbf5a6a9200842480689f8beb07124c743e9aa",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v64/mod-moreweaponvariants-1-6-2-26-3-fabric-368b4cf7.jar"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v72/mod-moreweaponvariants-1-6-2-26-3-fabric-641b1fae.jar"
       ],
       "preserve_if_exists": false
     },
@@ -8890,10 +8890,10 @@
       "id": "config-client-overlay",
       "side": "client",
       "extract_to": "config",
-      "size": 420217,
-      "sha256": "157c5f3ad001f4f267afa265a8ddbb60781c379c00b0f92114541c5bbc1254ed",
+      "size": 420242,
+      "sha256": "fe7fa04c3b63a51a9b0c0f3fe9c1019ca3177794d2a07c4263ccc7e732eab2f9",
       "urls": [
-        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v71/config-client-overlay-v71.zip"
+        "https://github.com/PhamTriHien/TriHienKun_Modpack/releases/download/v72/config-client-overlay-v72.zip"
       ]
     },
     {
